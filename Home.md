@@ -32,3 +32,5 @@ Meeting agenda/notes:
 * [[27th April 2017|Meeting-27th-April-2017]] (A)
 * [[11th May 2017|Meeting-11th-May-2017]] (A)
 * [[18th May 2017|Meeting-18th-May-2017]] (B) *Introduction of (B) schedule meetings*
+* [[25th May 2017|Meeting-25th-May-2017]] (A)
+* [[1st Jun 2017|Meeting-1st-Jun-2017]] (B)
