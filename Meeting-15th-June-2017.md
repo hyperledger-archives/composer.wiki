@@ -2,10 +2,18 @@
 
 Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST) on the 15th June 2017. The meeting is scheduled to be 1 hour long, although it may end earlier.
 
-To join the above listed calls: https://www.uberconference.com/hyperledger-community
-Optional dial in number: 401-283-2000,,,4807579435#
-No PIN needed
-Regional dial in numbers can be found here: https://www.uberconference.com/international
+### How to join:
+
+**Join via Zoom Conferencin**g from PC, Mac, Linux, iOS or Android: https://zoom.us/j/441168172
+
+**Or iPhone** one-tap (US Toll): +14086380968,441168172# or +16465588656,441168172#
+
+**Or Telephone:**
+Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
++1 855 880 1246 (US Toll Free)
++1 877 369 0926 (US Toll Free)
+Meeting ID: 441 168 172
+International numbers available: https://zoom.us/zoomconference?m=4IcjK7Q6jLj-wtjpwsMaXd0BSN_OFJW3
 
 Agenda:
 
