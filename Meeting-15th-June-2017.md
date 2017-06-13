@@ -5,6 +5,7 @@ Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST) on the 15th June 20
 ### How to join:
 
 **Join via Zoom Conferencin**g from PC, Mac, Linux, iOS or Android: https://zoom.us/j/441168172
+(once you join, you can optionally enable Video and have the option to Mute when in listen mode)
 
 **Or iPhone** one-tap (US Toll): +14086380968,441168172# or +16465588656,441168172#
 
