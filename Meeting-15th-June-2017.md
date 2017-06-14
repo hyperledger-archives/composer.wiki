@@ -16,9 +16,12 @@ Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
 Meeting ID: 441 168 172
 International numbers available: https://zoom.us/zoomconference?m=4IcjK7Q6jLj-wtjpwsMaXd0BSN_OFJW3
 
-Agenda:
+Agenda includes:
 
-    TBC
+    * Query support
+    * HLF v1 Beta support
+    * Vehicle Lifecycle demo status
+    * Usual items: Release cycle, show & tell etc.
 
 Minutes:
 
