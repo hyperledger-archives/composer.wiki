@@ -12,5 +12,6 @@ AGENDA:
 
 * Composer Query Language and Runtime
 * Identity Cards (update by Design team)
+* New release of Composer - v0.8.1 ->  https://github.com/hyperledger/composer/releases/tag/v0.8.1 
 
 This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at  https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
