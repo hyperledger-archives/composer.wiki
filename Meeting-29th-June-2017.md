@@ -12,3 +12,5 @@ Agenda includes:
 
     * TBA
     * Usual items: Release cycle, show & tell etc.
+
+This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
