@@ -10,7 +10,7 @@ Or Telephone (eg travelling) : Dial: +1 408 638 0968 (US Toll) or +1 646 558 865
 
 Agenda includes:
 
-    * TBA
+    * Overview of the runtime architecture
     * Usual items: Release cycle, show & tell etc.
 
 This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
