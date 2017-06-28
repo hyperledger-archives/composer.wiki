@@ -10,6 +10,7 @@ Or Telephone (eg travelling) : Dial: +1 408 638 0968 (US Toll) or +1 646 558 865
 
 Agenda includes:
 
+    * Introduction to queries
     * Overview of the runtime architecture
     * Usual items: Release cycle, show & tell etc.
 
