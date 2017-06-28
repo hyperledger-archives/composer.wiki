@@ -1,4 +1,4 @@
-# Hyperledger Composer Hackathon #1
+# Hyperledger Composer Hackathon: Planes and Parts
 
 ## Getting Organised
 
