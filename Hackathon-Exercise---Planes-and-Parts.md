@@ -65,3 +65,7 @@ See http://proaviation.com/inventory/ for an example parts catalog.
 - Parts in GOOD condition (>8)  that are less than 1 year old that are replaced (may indicate fraud)
 - Parts whose condition IMPROVES
 - A part that is replaced for another that is in worse condition
+
+## ...and the results
+
+Here's a link to the [git-repo](https://github.com/ampretia/airline-regulation/blob/master/README.md) for one of the teams. 
