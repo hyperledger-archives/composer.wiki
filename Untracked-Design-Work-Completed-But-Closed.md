@@ -35,9 +35,11 @@ A toggle was placed above the tabled data to view the code in a more visual way.
 ![4](https://ibm.box.com/shared/static/2ohcf79pu576x3g9r94xfsq131k5us86.png)
 
 
+### Lost issue: Building a Business Network without writing any code!
+
+Early low fidelity ideas around an editor for a business user to build out a .cto file without writing any code! See images below
 
 ![](https://ibm.box.com/shared/static/wnw7tlk3438tj19ot1vippmno1vwgopi.jpg)
-
 ![](https://ibm.box.com/shared/static/lwq08dr73ng5tcymu2pmpbnwtxb16f29.jpg)
 
 ---
