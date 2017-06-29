@@ -23,3 +23,9 @@ This abstracts the code away from the creation of access control lists.
 
 ---
 
+### Lost issue: Viewing tabled data in a more visual way
+Hifi designs available on page 26 of this file: https://ibm.box.com/s/xy3328aztk5ah69aonmsgj94qneezy62
+
+A toggle was placed above the tabled data to view the code in a more visual way. This was for our business users' use cases.
+
+---
