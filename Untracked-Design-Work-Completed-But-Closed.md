@@ -28,8 +28,8 @@ Hifi designs available on page 26 of this file: https://ibm.box.com/s/xy3328aztk
 
 A toggle was placed above the tabled data to view the code in a more visual way. This was for our business users' use cases. See images below
 
-- https://ibm.box.com/s/lwq08dr73ng5tcymu2pmpbnwtxb16f29
+![](https://ibm.box.com/shared/static/wnw7tlk3438tj19ot1vippmno1vwgopi.jpg)
 
-- https://ibm.box.com/s/lwq08dr73ng5tcymu2pmpbnwtxb16f29
+![](https://ibm.box.com/shared/static/lwq08dr73ng5tcymu2pmpbnwtxb16f29.jpg)
 
 ---
