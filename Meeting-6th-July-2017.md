@@ -12,7 +12,10 @@ Or Telephone: Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) +1 85
 
 AGENDA:
 
-tba
+* Events in Playground
+* ACL  enhancements
+* NPM import capability
+* Design Update: Query support in Playground
 
 Planned new release of Composer - v0.9.1 -> https://github.com/hyperledger/composer/releases/tag/v0.9.1
 This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
