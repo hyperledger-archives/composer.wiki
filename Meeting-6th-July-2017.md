@@ -1,6 +1,6 @@
 Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 6th July 2017. The meeting is scheduled to be 1 hour long, although it may end earlier.
 
-** Please note that Meetings will be switched to *Wednesdays* instead of Thursdays,  from 12th July 2017 : same alternating schedules weekly - ie Schedule A (above) or Schedule B (9am UTC, 10am UK, 5am ET, 2am PT) and will be on the calendar [here](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=US/Arizona)
+** Please note that Meetings will be switched to *Wednesdays* instead of Thursdays,  from 12th July 2017 : same alternating schedules weekly - ie Schedule A (above) or Schedule B (9am UTC, 10am UK, 5am ET, 2am PT) and will be on the calendar** [here](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=US/Arizona)
 
 How to join:
 
