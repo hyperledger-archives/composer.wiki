@@ -15,7 +15,10 @@ AGENDA:
 * Events in Playground
 * ACL  enhancements
 * NPM import capability
+* Release 0.9.0 of Composer supports Hyperledger Fabric RC 1 ( v1.0 Fabric 'beta' should in theory, also work !)
 * Design Update: Query support in Playground
+* Miscellaneous: Dynamic runtime/chaincode logging ; Endorsement policies; Specify affiliation when issuing an identity
 
-Planned new release of Composer - v0.9.1 -> https://github.com/hyperledger/composer/releases/tag/v0.9.1
+New release of Composer today - v0.9.1 -> https://github.com/hyperledger/composer/releases/tag/v0.9.1
+
 This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
