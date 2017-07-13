@@ -1,4 +1,4 @@
-Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST) on the 15th June 2017. The meeting is scheduled to be 1 hour long, although it may end earlier.
+Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST) on the 13th July 2017. The meeting is scheduled to be 1 hour long, although it may end earlier.
 
 How to join:
 
