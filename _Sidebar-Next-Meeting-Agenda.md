@@ -1,4 +1,4 @@
-Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 20th July 2017. The meeting is scheduled to be 1 hour long, although it may end earlier.
+Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 20th July 2017. This weekly meeting is scheduled to be 1 hour long, although it may end earlier.
 
 ** Please note that Meetings are alternated Wednesdays and Thursdays each week.  ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calander [here](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=US/Arizona)
 
