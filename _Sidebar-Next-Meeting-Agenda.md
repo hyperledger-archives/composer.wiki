@@ -12,12 +12,17 @@ Or Telephone: Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) +1 85
 
 AGENDA:
 
-System level ACLs (MW)
-Identity changes (SS)
-Composer Queries: REST API support (FX/DS)
-Install and Start changes (DK)
-ID Cards progress (Design)
-Design team update (Design)
+* System level ACLs (MW)
+
+* Identity changes (SS) 
+
+* Composer Queries: REST API support (FX/DS) 
+
+* Install and Start changes (DK)
+
+* ID Cards progress (Design)
+
+* Design team update (Design)
 
 New release of Composer today - v0.10.0 -> https://github.com/hyperledger/composer/releases/tag/v0.10.0
 
