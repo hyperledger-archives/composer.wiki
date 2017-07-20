@@ -14,9 +14,10 @@ AGENDA:
 
 AGENDA:
 
-System level ACLs (MW)
-Identity changes (SS)
-Composer Queries: REST API support (FX/DS)
+* System level ACLs (MW)*
+
+* Identity changes (SS) *
+* Composer Queries: REST API support (FX/DS) *
 Install and Start changes (DK)
 ID Cards progress (Design)
 Design team update (Design)
