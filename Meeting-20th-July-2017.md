@@ -18,7 +18,7 @@ AGENDA:
 
 * Composer Queries: REST API support (FX/DS) 
 
-* Install and Start changes - Improved support for Hyperledger Fabric v1.0 configurations with multiple orgs (DK)
+* Install and Start changes (DK)
 
 * ID Cards progress (Design)
 
