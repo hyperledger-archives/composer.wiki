@@ -17,7 +17,7 @@ AGENDA:
 
 New release of Composer today - v0.10.0 -> https://github.com/hyperledger/composer/releases/tag/v0.10.0
 
-** Please note that Meetings are alternated Wednesdays and Thursdays each week.  ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calander [here](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=US/Arizona)
+** Please note that Meetings are alternated Wednesdays and Thursdays each week.  ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calendar [here](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=US/Arizona)
 
 How to join:
 
