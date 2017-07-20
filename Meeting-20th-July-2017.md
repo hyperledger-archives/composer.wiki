@@ -12,8 +12,6 @@ Or Telephone: Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) +1 85
 
 AGENDA:
 
-AGENDA:
-
 * System level ACLs (MW)
 
 * Identity changes (SS) 
