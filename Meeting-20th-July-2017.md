@@ -12,10 +12,15 @@ Or Telephone: Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) +1 85
 
 AGENDA:
 
-TBA
+AGENDA:
 
-Composer Queries REST API support
+System level ACLs (MW)
+Identity changes (SS)
+Composer Queries: REST API support (FX/DS)
+Install and Start changes (DK)
+ID Cards progress (Design)
+Design team update (Design)
 
-New release of Composer today - v.0.10.0 -> https://github.com/hyperledger/composer/releases/tag/v.0.10.0
+New release of Composer today - v0.10.0 -> https://github.com/hyperledger/composer/releases/tag/v0.10.0
 
 This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
