@@ -11,8 +11,6 @@ AGENDA:
 
 * Install and Start changes (DK)
 
-* ID Cards progress (Design)
-
 * Design team update (Design)
 
 New release of Composer today - v0.10.0 -> https://github.com/hyperledger/composer/releases/tag/v0.10.0
