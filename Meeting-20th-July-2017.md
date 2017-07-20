@@ -14,13 +14,17 @@ AGENDA:
 
 AGENDA:
 
-* System level ACLs (MW)*
+* System level ACLs (MW)
 
-* Identity changes (SS) *
-* Composer Queries: REST API support (FX/DS) *
-Install and Start changes (DK)
-ID Cards progress (Design)
-Design team update (Design)
+* Identity changes (SS) 
+
+* Composer Queries: REST API support (FX/DS) 
+
+* Install and Start changes (DK)
+
+* ID Cards progress (Design)
+
+* Design team update (Design)
 
 New release of Composer today - v0.10.0 -> https://github.com/hyperledger/composer/releases/tag/v0.10.0
 
