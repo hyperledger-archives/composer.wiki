@@ -1,10 +1,15 @@
 Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST) on the 26th July 2017. The meeting is scheduled to be 1 hour long, although it may end earlier.
 
 Agenda:
+
 Playground enhancements (CC)
+
 Historian - progress update (MW)
+
 ID Cards - progress update (JT)
+
 Release Info
+
 Community Stories
 
 How to join:
