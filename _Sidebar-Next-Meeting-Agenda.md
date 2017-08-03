@@ -1,16 +1,6 @@
-Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST) on the 26th July 2017. The meeting is scheduled to be 1 hour long, although it may end earlier.
+Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 3rd Aug 2017. This weekly meeting is scheduled to be 1 hour long, although it may end earlier.
 
-Agenda:
-
-Playground enhancements (CC)
-
-Historian - progress update (MW)
-
-ID Cards - progress update (JT)
-
-Release Info
-
-Community Stories
+** Please note that Meetings are alternated Wednesdays and Thursdays each week. ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calendar here
 
 How to join:
 
@@ -18,6 +8,16 @@ Join via Zoom Conferencing from PC, Mac, Linux, iOS or Android: https://zoom.us/
 
 Or iPhone one-tap (US Toll): +14086380968,441168172# or +16465588656,441168172#
 
-Or Telephone (eg travelling) : Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) +1 855 880 1246 (US Toll Free) +1 877 369 0926 (US Toll Free) Meeting ID: 441 168 172 International numbers available: https://zoom.us/zoomconference?m=4IcjK7Q6jLj-wtjpwsMaXd0BSN_OFJW3 . Feel free to mute your phone if background noise etc.
+Or Telephone: Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) +1 855 880 1246 (US Toll Free) +1 877 369 0926 (US Toll Free) Meeting ID: 441 168 172 International numbers available: https://zoom.us/zoomconference?m=4IcjK7Q6jLj-wtjpwsMaXd0BSN_OFJW3
+
+AGENDA:
+
+Historian (MW)
+
+Docs Changes - Queries and REST (PO)
+
+Design team update (Design)
+
+New release of Composer today - v0.11.0 -> https://github.com/hyperledger/composer/releases/tag/v0.11.0 (when created)
 
 This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
