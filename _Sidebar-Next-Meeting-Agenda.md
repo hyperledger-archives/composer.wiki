@@ -2,11 +2,7 @@ Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST) on the 9th August 2
 
 Agenda:
 
-Playground enhancements (CC)
-
-Historian - progress update (MW)
-
-ID Cards - progress update (JT)
+TBA
 
 Release Info
 
