@@ -12,12 +12,12 @@ Or Telephone: Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) +1 85
 
 AGENDA:
 
-Historian (MW)
+Links between Business Networks - Preview (SS)
 
-Docs Changes - Queries and REST (PO)
+ID Cards progress (PO)
 
 Design team update (Design)
 
-New release of Composer today - v0.11.0 -> https://github.com/hyperledger/composer/releases/tag/v0.11.0 (when created)
+New release of Composer today -> https://github.com/hyperledger/composer/releases (ie updated with latest release info)
 
 This session will be recorded and a link to the weekly recordings past and present (accessible by anyone) is available at https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk
