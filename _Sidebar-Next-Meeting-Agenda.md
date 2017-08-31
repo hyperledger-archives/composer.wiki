@@ -17,10 +17,9 @@ Or Skype for Business (Lync): https://ibm.zoom.us/skype/391705436
 
 AGENDA:
 
-Links between Business Networks - Update (SS)
+ID Cards - Update (James)
 
-ID Cards - Update (CC?)
-
+Native Nodejs support – Update(David) 
 
 New release of Composer 0.12.0 -> https://github.com/hyperledger/composer/releases (ie updated with latest release info)
 
