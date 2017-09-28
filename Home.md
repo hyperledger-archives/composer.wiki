@@ -24,3 +24,4 @@ Week (A) meetings are held at 4pm UTC (5pm UK, 12pm ET, 9am PT).
 Week (B) meetings are held at 9am UTC (10am UK, 2:30pm IST, 5pm CST).
 
 For past Meeting agenda/notes: Click 'Pages' twisty above or check 'More' in that link for further history.
+For past Recordings: Click [here](https://github.com/hyperledger/composer/wiki/Community-Call-Recordings-\(archive\))
