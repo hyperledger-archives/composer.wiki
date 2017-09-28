@@ -3,4 +3,6 @@ Next Meeting
 
 Details of how to join the Zoom Call are contained in the posted agenda.
 
-Link to past recordings shown further down.
+For Past Agendas: See 'Pages' twisty.
+
+For Past Recordings: See here
