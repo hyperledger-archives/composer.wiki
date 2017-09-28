@@ -23,14 +23,4 @@ The meetings run on an alternating call schedule. We are running the meetings on
 Week (A) meetings are held at 4pm UTC (5pm UK, 12pm ET, 9am PT).  
 Week (B) meetings are held at 9am UTC (10am UK, 2:30pm IST, 5pm CST).
 
-Meeting agenda/notes:
-
-* [[16th March 2017|Meeting-16th-March-2017]] (A)
-* [[23rd March 2017|Meeting-23rd-March-2017]] (A) *Special meeting, introduction to Fabric Composer*
-* [[30th March 2017|Meeting-30th-March-2017]] (A)
-* [[13th April 2017|Meeting-13th-April-2017]] (A) 
-* [[27th April 2017|Meeting-27th-April-2017]] (A)
-* [[11th May 2017|Meeting-11th-May-2017]] (A)
-* [[18th May 2017|Meeting-18th-May-2017]] (B) *Introduction of (B) schedule meetings*
-* [[25th May 2017|Meeting-25th-May-2017]] (A)
-* [[1st Jun 2017|Meeting-1st-Jun-2017]] (B)
+For past Meeting agenda/notes: Click 'Pages' twisty above or check 'More' in that link for further history.
