@@ -5,4 +5,4 @@ Details of how to join the Zoom Call are contained in the posted agenda.
 
 For Past Agendas: See 'Pages' twisty.
 
-For Past Recordings: See here
+For Past Recordings (stored on Google Drive): See [here](https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk)
