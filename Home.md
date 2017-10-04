@@ -6,6 +6,9 @@ This wiki is used to track communications, meetings, and events for the Hyperled
 
 You can speak to us on [RocketChat](https://chat.hyperledger.org). We have two channels, `#composer` for user discussion, and `#composer-dev` for development discussion
 
+Join the Community Call (weekly, but on alternate Wednesdays and Thursdays**) -> Join via Zoom Conferencing fhttps://zoom.us/j/441168172 
+
+
 You can ask us questions on [Stack Overflow](http://stackoverflow.com/questions/tagged/hyperledger-composer) using the `hyperledger-composer` tag.
 
 You can tweet us by using the [#Hyperledger #Composer](https://twitter.com/search?src=typd&q=%23Hyperledger%20%23Composer) hashtag.
@@ -18,10 +21,10 @@ We have a weekly meetings where we discuss:
 * Retrospective - what has been going well, or not so well, and how can we improve?
 * What's coming - what are we planning to do next, review designs for future work, etc.
 
-The meetings run on an alternating call schedule. We are running the meetings on an alternating schedule as we would like to ensure that everyone gets a chance to participate - regardless of their timezone 😄 
+** The Community calls run on an alternating call schedule. We are running the calls on an alternating schedule as we would like to ensure that everyone gets a chance to participate - regardless of their timezone 😄 
 
 Week (A) meetings are held at 4pm UTC (5pm UK, 12pm ET, 9am PT).  
 Week (B) meetings are held at 9am UTC (10am UK, 2:30pm IST, 5pm CST).
 
-For past Meeting agenda/notes: Click 'Pages' twisty above or check 'More' in that link for further history.
-For past Recordings: Click [here](https://github.com/hyperledger/composer/wiki/Community-Call-Recordings-\(archive\))
+For past Community call agenda/notes: Click 'Pages' twisty above or check 'More' in that link for further history.
+For past Community Recordings: Click [here](https://github.com/hyperledger/composer/wiki/Community-Call-Recordings-\(archive\))
