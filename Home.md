@@ -12,9 +12,9 @@ You can ask us questions on [Stack Overflow](http://stackoverflow.com/questions/
 
 You can tweet us by using the [#Hyperledger #Composer](https://twitter.com/search?src=typd&q=%23Hyperledger%20%23Composer) hashtag.
 
-# Meetings
+# Community Call Meetings
 
-We have a weekly meetings where we discuss:
+We have a weekly community call meeting where we discuss:
 
 * What's new - what work has gone in recently, a "show and tell" of what we have achieved.
 * Retrospective - what has been going well, or not so well, and how can we improve?
