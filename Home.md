@@ -4,10 +4,9 @@ This wiki is used to track communications, meetings, and events for the Hyperled
 
 # How we communicate
 
-You can speak to us on [RocketChat](https://chat.hyperledger.org). We have two channels, `#composer` for user discussion, and `#composer-dev` for development discussion
-
 Join the Community Call (weekly, but on alternate Wednesdays and Thursdays**) -> Join via Zoom Conferencing https://zoom.us/j/441168172 
 
+You can speak to us on [RocketChat](https://chat.hyperledger.org). We have two channels, `#composer` for user discussion, and `#composer-dev` for development discussion
 
 You can ask us questions on [Stack Overflow](http://stackoverflow.com/questions/tagged/hyperledger-composer) using the `hyperledger-composer` tag.
 
