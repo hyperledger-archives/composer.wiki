@@ -1,8 +1,9 @@
+Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 12th Oct 2017. This weekly meeting is scheduled to be (up to) 1 hour long - it may end earlier.
+
 This week we will cover:
 
-Release 0.13.2 this week – check out the Release notes (Thurs) - https://github.com/hyperledger/composer/releases !
+Release 0.14.0 this week – check out the Release notes (on Thurs) - https://github.com/hyperledger/composer/releases !
 
-Loopback Filter support (Work in Progress) – Update from Fenglian Xu
 
 ** Please note that Meetings are alternated Wednesdays and Thursdays each week. ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calendar here
 
