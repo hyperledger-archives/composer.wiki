@@ -2,10 +2,14 @@ Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 12th Oct 2
 
 This week we will cover:
 
-Release 0.14.0 this week – check out the Release notes (on Thurs) - https://github.com/hyperledger/composer/releases !
+* Release 0.14.0 this week – 'breaking changes' **   https://github.com/hyperledger/composer/releases
+
+* Don't forget - Conga Comics :-)  https://congacomic.tumblr.com/
 
 
-** Please note that Meetings are alternated Wednesdays and Thursdays each week. ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calendar here
+** Check out the Release notes (release availability will be posted on Rocketchat later today FYI).
+
+** Please note that Meetings are alternated Wednesdays (Schedule A) and Thursdays (Schedule B) each week. ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calendar [here](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=US/Arizona)
 
 How to join:
 
