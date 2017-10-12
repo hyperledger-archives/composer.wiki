@@ -4,7 +4,7 @@ This week we will cover:
 
 * Release 0.14.0 this week – 'breaking changes' **   https://github.com/hyperledger/composer/releases
 
-* Don't forget - Conga Comics :-)  https://congacomic.tumblr.com/
+* Don't forget - Composer team's Conga Comics :-)  https://congacomic.tumblr.com/
 
 
 ** Check out the Release notes (release availability will be posted on Rocketchat later today FYI).
