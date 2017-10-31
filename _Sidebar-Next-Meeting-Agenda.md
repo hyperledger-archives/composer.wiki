@@ -1,5 +1,5 @@
 Next Community Call:
-[Oct 18th - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-18th-October-2017)
+[Nov 1st - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-1st-November-2017)
 
 Join the call via Zoom Conferencing from PC, Mac, Linux, iOS or Android: https://zoom.us/j/441168172 
 
