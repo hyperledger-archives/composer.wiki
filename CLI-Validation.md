@@ -23,7 +23,7 @@ $ ./startFabric.sh # will remove containers that exist previously including dev-
 $ ./createPeerAdminCard.sh
 ```
 
-Obtain two BNA files from the [Composer Playground on Bluemix](http://composer-playground-unstable.mybluemix.net/). Import a sample and the export the original sample, and an edited sample that has included a new Asset and Participant. This guide will assume that the basic-sample-network has been exported.
+Obtain the basic-sample-network.bna from [Composer Playground on Bluemix](http://composer-playground-unstable.mybluemix.net/). This guide will assume that the basic-sample-network has been exported.
 
 ### CLI Commands
 
