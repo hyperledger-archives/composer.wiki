@@ -29,16 +29,16 @@ Obtain the basic-sample-network.bna from [Composer Playground on Bluemix](http:/
 
 1) Build a new BNA file
     - unzip the exported BNA file
-    - delete the original BNA file
+    - delete the original BNA file  
     - build a BNA by targeting the folder that was created on unzip ``` composer archive create -t dir -a basic-sample-network.bna -n network ```
 
-2) Perform a runtime install
+2) Perform a runtime install  
     ``` composer runtime install --card PeerAdmin@hlfv1 --businessNetworkName basic-sample-network ```
 
-3) Deploy the business network
+3) Deploy the business network  
     ``` composer network start --card PeerAdmin@hlfv1 --networkAdmin admin --networkAdminEnrollSecret adminpw --archiveFile basic-sample-network.bna --file networkadmin ```
 
-4) Import the network administrator identity
+4) Import the network administrator identity  
     ```composer card import --file networkadmin ```
 
 5) Check the network
