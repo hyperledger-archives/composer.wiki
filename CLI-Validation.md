@@ -47,8 +47,8 @@ Obtain two BNA files from [Composer Playground on Bluemix](http://composer-playg
 
 6) Update with the edited BNA
     - update ``` composer network update --card admin@basic-sample-network -a v2.bna ```
-    - ping ``` composer network ping -n basic-sample-network -p hlfv1 -i admin -s mySecret ```
-    - list all ``` composer network list -n basic-sample-network -p hlfv1 -i admin -s mySecret ```
+    - ping ``` composer network ping --card admin@basic-sample-network ```
+    - list all ``` composer network list --card admin@basic-sample-network ```
     - check that the new items are listed
 
 7) Create and check participants
