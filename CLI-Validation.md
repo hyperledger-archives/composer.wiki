@@ -59,7 +59,7 @@ Obtain two BNA files from [Composer Playground on Bluemix](http://composer-playg
 8) Submit a transaction
     - submit a system transaction to add asset ```composer transaction submit --card admin@basic-sample-network -d '{"$class": "org.hyperledger.composer.system.AddAsset","registryType": "Asset","registryId": "org.acme.sample.SampleAsset", "targetRegistry" : "resource:org.hyperledger.composer.system.AssetRegistry#org.acme.sample.SampleAsset", "resources": [{"$class": "org.acme.sample.SampleAsset","assetId": "newAsset","owner": "resource:org.acme.sample.SampleParticipant#bob","value": "101"}]}'```
     - Submit a user transaction ```composer transaction submit --card admin@basic-sample-network -d '{"$class": "org.acme.sample.SampleTransaction",  "asset": "resource:org.acme.sample.SampleAsset#newAsset",  "newValue": "5"}'```
-    - list all ``` composer network list -n basic-sample-network -p hlfv1 -i admin -s mySecret ```
+    - list all ``` composer network list --card admin@basic-sample-network ```
     - list assets ``` composer network list --card admin@basic-sample-network -r org.acme.sample.SampleAsset ```
 
 9) Work with IDs
