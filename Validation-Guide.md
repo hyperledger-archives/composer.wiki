@@ -19,9 +19,9 @@ __Assumption__ is that stories have been closed off properly
 
 # Core Aspects
 We wish to validate all core aspects:
- - [User guides](./guide-validation.md)
- - [Runtime](./runtime-validation.md)
- - [Playground](./playground-validation.md)
+ - [User guides](https://github.com/hyperledger/composer/wiki/Tutorial-Validation)
+ - [Runtime](https://github.com/hyperledger/composer/wiki/Runtime-Validation)
+ - [Playground](https://github.com/hyperledger/composer/wiki/PlaygroundValidation)
  - [CLI](https://github.com/hyperledger/composer/wiki/CLI-Validation)
 
 Each link above will provide a guide for validation purposes. It should be possible to follow the guides without reaching an error case. Upon completion of the above valiadtion guides, and in the presence of a clean build, we can progress to the release phase.
