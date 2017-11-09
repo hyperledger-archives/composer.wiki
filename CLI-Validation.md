@@ -46,7 +46,7 @@ Obtain two BNA files from [Composer Playground on Bluemix](http://composer-playg
     - list assets ``` composer network list --card admin@basic-sample-network -r org.acme.sample.SampleAsset ```
 
 6) Update with the edited BNA
-    - update ``` composer network update -i admin -s silent -p hlfv1 -a v2_bna ```
+    - update ``` composer network update --card admin@basic-sample-network -a v2.bna ```
     - ping ``` composer network ping -n basic-sample-network -p hlfv1 -i admin -s mySecret ```
     - list all ``` composer network list -n basic-sample-network -p hlfv1 -i admin -s mySecret ```
     - check that the new items are listed
