@@ -35,7 +35,7 @@ Obtain two BNA files from [Composer Playground on Bluemix](http://composer-playg
 2) Perform a runtime install  
     ``` composer runtime install --card PeerAdmin@hlfv1 --businessNetworkName basic-sample-network ```
 
-3) Deploy the business network  
+3) Start the business network  
     ``` composer network start --card PeerAdmin@hlfv1 --networkAdmin admin --networkAdminEnrollSecret adminpw --archiveFile basic-sample-network.bna --file networkadmin ```
 
 4) Import the network administrator identity  
