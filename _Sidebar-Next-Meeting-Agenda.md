@@ -8,3 +8,5 @@ Call Schedule: (see 'Hyperledger Composer' entries)   https://calendar.google.co
 For Past Agendas: See 'Pages' twisty (above)
 
 For Past Recordings (stored on Google Drive): See [here](https://drive.google.com/open?id=0B_NJV6eJXAA1SDdTTjNmRktRdUk)
+
+[Validation](https://github.com/hyperledger/composer/wiki/Validation-Guide)
