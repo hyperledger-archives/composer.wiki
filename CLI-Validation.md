@@ -32,7 +32,7 @@ Obtain two BNA files from [Composer Playground on Bluemix](http://composer-playg
     - delete the original BNA file  
     - build a BNA by targeting the folder that was created on unzip ``` composer archive create -t dir -a basic-sample-network.bna -n network ```
 
-2) Perform a runtime install  
+2) Install a business network with a card at Fabric
     ``` composer runtime install --card PeerAdmin@hlfv1 --businessNetworkName basic-sample-network ```
 
 3) Start the business network  
