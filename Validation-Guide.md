@@ -22,7 +22,7 @@ We wish to validate all core aspects:
  - [User guides](./guide-validation.md)
  - [Runtime](./runtime-validation.md)
  - [Playground](./playground-validation.md)
- - [CLI](./cli-validation.md)
+ - [CLI](https://github.com/hyperledger/composer/wiki/CLI-Validation)
 
 Each link above will provide a guide for validation purposes. It should be possible to follow the guides without reaching an error case. Upon completion of the above valiadtion guides, and in the presence of a clean build, we can progress to the release phase.
 
