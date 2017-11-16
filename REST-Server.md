@@ -102,9 +102,11 @@ Connection Profile: hlfv1
 └───────────────────────────────┴───────────┴─────────────────────────┘
 ```
 
-Verify that the business network has started successfully using the new card
+Verify that the business network has started successfully using the new card.  Note that this step must be
+performed so that the certificates are retrieved and stored in the card (and replace the userid/secret).
+This essentially allows the card to be shareable across components once it has been exported.
 ```bash
-composer network ping -c admin@digitalproperty-network.card
+composer network ping -c admin@digitalproperty-network
 ```
 
 Great stuff.  However, this card cannot be used by anyone else now, it must first be exported.
@@ -125,25 +127,57 @@ After clicking the 'Let's Blockchain' button then click the 'Import Business Net
 
 Check that the card can successfully be imported. 
 
-If you click the 'Connect now' link on the card then you will probably receive an error saying something like `Error: Error trying to ping. Error: Composer runtime (0.15.1-20171116023036) is not compatible with client (0.15.0)` 
+Now click the 'Connect now' link on the card and check that Playground has successfully connected to the business network.
 
 
 # Starting up the REST server in Single User mode
 
-To do this we can use the existing card that we've already exported.
+To do this we can use the existing card in the card store like so:
 ```bash
-$ composer-rest-server -c bnaadmin-shared.card -n never
-```
-In a more realistic deployment scenario, you'd create a new Participant and issue it with a new Identity and export the business network card for the REST server to run as.
+$ composer-rest-server
+? Enter the name of the business network card to use: admin@digitalproperty-network
+? Specify if you want namespaces in the generated REST API: always use namespaces
+? Specify if you want to enable authentication for the REST API using Passport: No
+? Specify if you want to enable event publication over WebSockets: Yes
+? Specify if you want to enable TLS security for the REST API: No
 
-Now, go to the server in your browser (http://localhost:3000) and use the UI to create a new Participant (POST on /Person)
+To restart the REST server using the same options, issue the following command:
+   composer-rest-server -c admin@digitalproperty-network -n always -w true
+
+Discovering types from business network definition ...
+Discovered types from business network definition
+Generating schemas for all types in business network definition ...
+Generated schemas for all types in business network definition
+Adding schemas for all types to Loopback ...
+Added schemas for all types to Loopback
+Web server listening at: http://localhost:3000
+Browse your REST API at http://localhost:3000/explorer
+
+```
+
+Now, go to the server in your browser (http://localhost:3000) and use the UI to create a new Participant (POST to the Person type)
 Verify that you get a good return code and that the newly created Participant is listed in a GET call 
 
-Now issue a new Identity (POST /System/identities/issue) using the participant we just created and using a random userid 
-(which is eventually assoiated in the CA server with the certificate - I think).
+Now issue a new Identity (POST /System/identities/issue) using the participant we just created 
+Ensure a 200 return code and then download the card that is issued from the link in the UI.
+
+Check that you can import this card into the card store.
+```bash
+$ composer card import -f YourSpecifiedUserID\@digitalproperty-network.card
+```
+Test that you can CRUD other participants and types successfully.
+Ensure that your changes are reflected in the Playground 'Test' tab.
+
+Congratulations!
 
 # Running the REST server in Multi-User Mode
 
 <TODO>
 Document the exact steps to do this once I've tried it!
 </TODO>
+
+
+
+
+
+
