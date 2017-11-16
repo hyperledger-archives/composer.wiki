@@ -60,8 +60,10 @@ From the initial logon, the user should be presented with the “Hello World” 
 Check that all page links are linking correctly (no 404s)
 
 ### Scripts and Scenarios
-[Validation Scripts](https://github.com/hyperledger/composer/wiki/Playground-Operational-Validation)
-[Scenarios](https://github.com/hyperledger/composer/wiki/Playground-Runtime-Scenarios)
+
+- [Validation Scripts](https://github.com/hyperledger/composer/wiki/Playground-Operational-Validation)
+- [Scenarios](https://github.com/hyperledger/composer/wiki/Playground-Runtime-Scenarios)
+
 
 ### New Feature Testing
 
