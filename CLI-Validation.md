@@ -65,14 +65,14 @@ Obtain two BNA files from [Composer Playground on Bluemix](http://composer-playg
 9) Work with IDs
     - list current IDs ``` composer identity list  --card admin@basic-sample-network  ```
     - issue to bob ``` composer identity issue --card admin@basic-sample-network -u newUser1 -a "resource:org.acme.sample.SampleParticipant#bob" ``` (note the file name of the card created for this new identity)
-    - list current IDs again ``` composer identity list --card admin@basic-sample-network ``` (looking for ID status)
-    - import the card just created ``` composer card import --file newUser1@basic-sample-network.card ```
+    - list current IDs again ``` composer identity list --card admin@basic-sample-network ``` (check the state of the newUser1 ID is **ISSUED**)
+    - import the card created by the _identity issue_ command above ``` composer card import --file newUser1@basic-sample-network.card ```
     - check the card has been imported ``` composer card list   ```
-    - connect to the business network using the above userId and secret ``` composer network list --card newUser1@basic-sample-network ```
-    - list current IDs again ``` composer identity list --card admin@basic-sample-network ``` (looking for ID status changes)
-    - Obtain the long uuid for newUser1
+    - connect to the business network using the newUser1 card ``` composer network list --card newUser1@basic-sample-network ```
+    - list current IDs again ``` composer identity list --card admin@basic-sample-network ``` (check the state of the newUser1 ID has changed to **ACTIVATED**)
+    - Obtain the long uuid (identityId) for newUser1
     - revoke the id ``` composer identity revoke --card admin@basic-sample-network -u theLongUUID ```
-    - list current IDs again ``` composer identity list --card admin@basic-sample-network ``` (looking for ID status changes)
+    - list current IDs again ``` composer identity list --card admin@basic-sample-network ``` (check the state of the newUser1 ID has changed to **REVOKED**)
     - check that the id can't do anything ``` composer network list --card newUser1@basic-sample-network ```
 
 
