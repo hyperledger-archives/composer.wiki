@@ -178,20 +178,22 @@ Congratulations!
 
 Stop the currently running REST server using `Ctrl-C`.
 
-You will need to setup an authentication strategy for the REST server so that individual clients can identify themselves.  Follow the (Enabling Authorisation docs)[https://hyperledger.github.io/composer/integrating/enabling-rest-authentication.html]
-
-This guides you to validating that you can start up the REST server with authentication enabled using the GitHub OAuth Passport strategy.
+You will need to setup an authentication strategy for the REST server so that individual clients can identify themselves.  
+Follow the [Enabling Authentication documentation](https://hyperledger.github.io/composer/integrating/enabling-rest-authentication.html) to setup the REST server with authentication enabled using the GitHub OAuth Passport strategy.
 
 Start the server back up in multi-user mode using
 ```bash
 $ composer-rest-server -c admin@digitalproperty-network -m true
 ```
 
-Note that the -m option implies the -a option implicitly.
+Note that the -m option implies the -a option implicitly and you will know that you're running in Multi-user mode since you can now see the 'Wallet' system type in the REST server explorer page. 
 
 Now, navigate to the REST API explorer at http://localhost:3000/explorer/. If multiple user mode has been successfully enabled, any attempts to call one of the business network REST API operations using the REST API explorer should be rejected with an `Authorization Required` error message.
 
-You will know that you're running in Multi-user mode since you can now see the 'Wallet' system type in the REST server explorer page. 
+Authenticate your browser with GitHub by visiting 
+http://localhost:3000/auth/github
+
+Check that a token is displayed when you are redirected back to localhost.
 
 Check that the wallet does not contain any business network cards by calling the GET /wallet operation and checking for an empty array response.
 
