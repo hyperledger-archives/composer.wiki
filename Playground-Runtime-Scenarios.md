@@ -43,3 +43,5 @@ Perform the following:
  - Use the newly imported (playground export A) card to interact with the business network via CLI command(s)
  - Stand up the REST server and access via the playground exported card B
  - Use the REST SERVER to interact with the business network
+ - In Playground revoke A's ID
+ - On the command line use A's card to interact with the CLI (the command should fail)
