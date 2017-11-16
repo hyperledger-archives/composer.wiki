@@ -64,8 +64,7 @@ Obtain two BNA files from [Composer Playground on Bluemix](http://composer-playg
 
 9) Work with IDs
     - list current IDs ``` composer identity list  --card admin@basic-sample-network  ```
-    - issue to bob ``` composer identity issue --card admin@basic-sample-network -u newUser1 -a "resource:org.acme.sample.SampleParticipant#bob" ```
-    - record the output userid and secret for later. 
+    - issue to bob ``` composer identity issue --card admin@basic-sample-network -u newUser1 -a "resource:org.acme.sample.SampleParticipant#bob" ``` (note the file name of the card created for this new identity)
     - list current IDs again ``` composer identity list --card admin@basic-sample-network ``` (looking for ID status)
     - import the card just created ``` composer card import --file newUser1@basic-sample-network.card ```
     - check the card has been imported ``` composer card list   ```
