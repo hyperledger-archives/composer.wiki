@@ -9,7 +9,7 @@ Follow the 'Getting Started' processes:
 Follow the provided tutorials:
  - [Playground](https://hyperledger.github.io/composer/tutorials/playground-guide.html)
  - [Developer](https://hyperledger.github.io/composer/tutorials/developer-guide.html)
- - [Query](https://hyperledger.github.io/composer/installing/queries.html)
+ - [Query](https://hyperledger.github.io/composer/tutorials/queries.html)
 
 
 ### Documentation
