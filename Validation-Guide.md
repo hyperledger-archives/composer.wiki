@@ -21,6 +21,7 @@ We wish to validate all core aspects:
  - [Runtime](https://github.com/hyperledger/composer/wiki/Runtime-Validation)
  - [Playground](https://github.com/hyperledger/composer/wiki/PlaygroundValidation)
  - [CLI](https://github.com/hyperledger/composer/wiki/CLI-Validation)
+ - [REST Server](https://github.com/hyperledger/composer/wiki/REST-Server)
 
 Each link above will provide a guide for validation purposes. It should be possible to follow the guides without reaching an error case. Upon completion of the above valiadtion guides, and in the presence of a clean build, we can progress to the release phase.
 
