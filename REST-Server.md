@@ -195,7 +195,7 @@ http://localhost:3000/auth/github
 
 Check that a token is displayed when you are redirected back to localhost.
 
-Check that the wallet does not contain any business network cards by calling the GET /wallet operation and checking for an empty array response.
+Check that the wallet does not contain any business network cards by calling the GET operation on the /wallet endpoint and checking for an empty array response.
 
 In the Playground UI, create a new Participant and Issue a new identity for that Participant.  Activate the identity (must be done before export) and then from the 'My Business Networks' page, export the Business Network card.
 
