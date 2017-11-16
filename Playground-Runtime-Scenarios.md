@@ -39,7 +39,7 @@ Perform the following:
  - Import the NetworkAdmin card created by the CLI
  - Connect to the VLD business network
  - Create two new participants in playground, bind to an identities and export the cards (A and B)
- - Import the Playground exported card A using the CLI
+ - Import the Playground exported cards A and B using the CLI
  - Use the newly imported (playground export A) card to interact with the business network via CLI command(s)
  - Stand up the REST server and access via the playground exported card B
  - Use the REST SERVER to interact with the business network
