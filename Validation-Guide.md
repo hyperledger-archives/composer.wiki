@@ -37,7 +37,7 @@ Different users will attempt different things, be starting from different points
 
 ## The Release
 
-Once validation has passed, and the consensus is to cut a release, the [release process](./release-process.md) may be followed.
+Once validation has passed, and the consensus is to cut a release, the [release process](./The%20Release%20Process.md) may be followed.
 
 If a major version bump is being performed, it is essential to update and release:
  - composer-sample-applications
