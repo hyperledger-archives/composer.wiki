@@ -3,7 +3,7 @@ Next Community Call:
 
 Join the call via Zoom Conferencing from PC, Mac, Linux, iOS or Android: https://zoom.us/j/441168172 
 
-Call Schedule: (see 'Hyperledger Composer' entries)   https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=US/Arizona
+Call Schedule: (see 'Hyperledger Composer' entries)   https://wiki.hyperledger.org/community/calendar-public-meetings
 
 For Past Agendas: See 'Pages' twisty (above)
 
