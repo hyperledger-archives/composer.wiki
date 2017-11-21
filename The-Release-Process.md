@@ -1,8 +1,7 @@
 # The Release Process
 
-The release is cut directly from the [Hyperledger Composer GitHub pages](https://github.com/hyperledger/composer), and the release section is accessed directly from the main banner of the Hyperledger Composer page.
+The release is cut directly from the [Hyperledger Composer GitHub pages](https://github.com/hyperledger/composer), and the release section is accessed directly from the main banner of the Hyperledger Composer page, under the 'releases' tab.
 
-![alt text](./ReleaseBanner.png "Release Banner")
 
 Firstly a new release should be drafted, this outlines the items within a release, such as:
  - Features
