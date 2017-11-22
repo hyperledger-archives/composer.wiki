@@ -36,6 +36,7 @@ Perform the following:
  - Navigate to the unstable [Playground on Bluemix](http://composer-playground-unstable.mybluemix.net/) and export the vehicle lifecycle business network
  - Deploy the BA using the CLI
  - Start the local playground via `composer-playground` command
+ - Landing page should show PeerAdmin card created
  - Import the NetworkAdmin card created by the CLI
  - Connect to the VLD business network
  - Create two new participants in playground, bind to an identities and export the cards (A and B)
