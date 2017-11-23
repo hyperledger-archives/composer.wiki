@@ -76,7 +76,7 @@ $ composer runtime install -c PeerAdmin@hlfv1 -n digitalproperty-network
 Now upload the business network definition and instantiate it in the chaincode.
 
 ```
-$ composer network deploy -a digitalproperty-network.bna -c PeerAdmin@hlfv1 -A admin -S adminpw -f bnaadmin.card
+$ composer network start -a digitalproperty-network.bna -c PeerAdmin@hlfv1 -A admin -S adminpw -f bnaadmin.card
 ```
 
 Wow, that's a heck of a command. What does it do?
