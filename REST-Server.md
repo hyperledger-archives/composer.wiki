@@ -165,6 +165,7 @@ Verify that you get a good return code and that the newly created Participant is
 
 Now issue a new Identity (POST /System/identities/issue) using the participant we just created 
 Ensure a 200 return code and then download the card that is issued from the link in the UI.
+Note: remember to add the namespace onto the participant when issuing the identity `net.biz.digitalPropertyNetwork.Person#exampleParticipant`
 
 Check that you can import this card into the card store.
 ```bash
