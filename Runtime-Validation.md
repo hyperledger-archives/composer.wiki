@@ -20,13 +20,17 @@ $ mkdir fabric-tools && cd fabric-tools
 $ curl -O https://raw.githubusercontent.com/hyperledger/composer-tools/master/packages/fabric-dev-servers/fabric-dev-servers.zip
 $ unzip fabric-dev-servers.zip
 $./startFabric.sh # will remove containers that exist previously including dev-* containers
-$./createComposerProfile.sh
+$./createPeerAdminCard.sh
 $ cd  # ie $HOME
 #
 $ git clone https://github.com/hyperledger/composer-sample-applications.git
 <output redacted>
 $ cd composer-sample-applications/packages/digitalproperty-app
 $ sed -i.ORIG 's/\("composer-.*".*\):.*"/\1:"unstable"/g' package.json
+
+Verify that the 'sed' worked fine - 'grep' output should indicate composer dependencies are 'unstable' versions
+$ grep unstable package.json
+
 $ npm install --tag=unstable
 $ npm run deployNetwork  # will/should install a docker container suffixed with this 'unstable' composer release
 $ docker ps -a # check the container version after the business network name eg digitalproperty-network
@@ -50,16 +54,7 @@ Verify that the 'sed' worked fine - 'grep' output should indicate composer depen
 $ grep unstable package.json
 $ npm install --tag=unstable
 
-For test, you'll need a .bna for that directory, deploy it and create an admin@that-network card for it - the example below runs the setup for digital-property app (one of the sample applications that populates registries as part of its setup). You need import to import the card, because npm test requires it.
-
-Create (or grab a copy of the pre-existing BNA if one exists) in(to) "$HOME"
-
-$ cp -p ./node_modules/digitalproperty-network/dist/digitalproperty-network.bna $HOME
-$ composer network deploy --card PeerAdmin@hlfv1 --archiveFile $HOME/digitalproperty-network.bna -A admin -S adminpw -f digNetAdmin.card
-
-$ composer card import --file digNetAdmin.card
-
-$ npm test      # this uses admin@digitalproperty-network to add / bootstrap demo data
+$ npm test    
 ```
  
 ## Vehicle Lifecycle Demo
