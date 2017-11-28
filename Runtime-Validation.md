@@ -40,7 +40,7 @@ Following from testing of the digital-property-app, a similar operation should b
 $ git clone https://github.com/hyperledger/composer-sample-networks.git
 ```
 
-Move through each of the sample networks in sequence, updating their composer package dependancies to point to the unstable version and then run the npm test.
+Move through each of the sample networks in sequence, updating their composer package dependencies to point to the unstable version and then run the npm test. 
 ```
 $ cd composer-sample-networks/packages/myTestPackageItem
 $ sed -i.ORIG 's/\("composer-.*".*\):.*"/\1:"unstable"/g' package.json
@@ -49,7 +49,17 @@ Verify that the 'sed' worked fine - 'grep' output should indicate composer depen
 ```
 $ grep unstable package.json
 $ npm install --tag=unstable
-$ npm test
+
+For test, you'll need a .bna for that directory, deploy it and create an admin@that-network card for it - the example below runs the setup for digital-property app (one of the sample applications that populates registries as part of its setup). You need import to import the card, because npm test requires it.
+
+Create (or grab a copy of the pre-existing BNA if one exists) in(to) "$HOME"
+
+$ cp -p ./node_modules/digitalproperty-network/dist/digitalproperty-network.bna $HOME
+$ composer network deploy --card PeerAdmin@hlfv1 --archiveFile $HOME/digitalproperty-network.bna -A admin -S adminpw -f digNetAdmin.card
+
+$ composer card import --file digNetAdmin.card
+
+$ npm test      # this uses admin@digitalproperty-network to add / bootstrap demo data
 ```
  
 ## Vehicle Lifecycle Demo
@@ -74,9 +84,9 @@ Verification Stage (basic)
 
 Verification Stage (adv)
  - Use the Ionic App to drive the vehicle lifecycle
- -- From the ionic app, define the car order and then select 'build'
- -- From the manufcturing page, commence manufacture
- -- From the VDA page, observe the chains being generated as the order progresses
+ -- From the ionic app, define the car order and then select 'build' 
+ -- From the manufacturing page, commence manufacture
+ -- From the VDA Dashboard page, observe the blocks in the chains being generated as the order progresses - if you don't see anything check the Node-Red tab and see if there are any errors displayed (if so, click on the Debug tab)
  - Log into Playground and inspect transactions via Historian, and all items in the registry
 
 Points to note:
