@@ -49,7 +49,7 @@ $ sed -i.ORIG 's/\("composer-.*".*\):.*"/\1:"unstable"/g' package.json
 ```
 $ grep unstable package.json
 $ npm install --tag=unstable
-$npm test
+$ npm test
 ```
  
 ## Vehicle Lifecycle Demo
