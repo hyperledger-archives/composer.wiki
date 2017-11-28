@@ -13,7 +13,7 @@ Pre-requisites:
 Those working on Ubuntu may follow the following guide to automatically install all required components:
 
 ```
-$ curl -O https://raw.githubusercontent.com/hyperledger/composer-sample-applications/master/packages/getting-started/scripts/prereqs-ubuntu.sh
+$ curl -O https://hyperledger.github.io/composer/prereqs-ubuntu.sh
 $ chmod u+x prereqs-ubuntu.sh
 
 $ ./prereqs-ubuntu.sh
