@@ -28,7 +28,7 @@ $ git clone https://github.com/hyperledger/composer-sample-applications.git
 $ cd composer-sample-applications/packages/digitalproperty-app
 $ sed -i.ORIG 's/\("composer-.*".*\):.*"/\1:"unstable"/g' package.json
 
-Verify that the 'sed' worked fine - 'grep' output should indicate composer dependencies are 'unstable' versions
+# Verify that the 'sed' worked fine - 'grep' output should indicate composer dependencies are 'unstable' versions
 $ grep unstable package.json
 
 $ npm install --tag=unstable
