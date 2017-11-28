@@ -44,6 +44,10 @@ Move through each of the sample networks in sequence, updating their composer pa
 ```
 $ cd composer-sample-networks/packages/myTestPackageItem
 $ sed -i.ORIG 's/\("composer-.*".*\):.*"/\1:"unstable"/g' package.json
+```
+# Verify that the 'sed' worked fine - output should indicate composer dependencies are 'unstable' versions
+```
+$ grep unstable package.json
 $ npm install --tag=unstable
 $npm test
 ```
