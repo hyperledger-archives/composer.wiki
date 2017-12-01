@@ -14,10 +14,11 @@ Markdown | Less | Pretty
 1 | 2 | 3
 
 
-:small_blue_diamond:   [`Blockchain Recap`](#recap)   | :small_blue_diamond: [`Business Network Cards`](#bizcards)| :small_blue_diamond:  [Issues](#issue) 
-col 2 is      | centered      |   $12 
-zebra stripes | are neat      |    $1 
-col 4 is      | centered      |   $12 
+:small_blue_diamond:   [`Blockchain Recap`](#recap) | :small_blue_diamond: [`Business Network Cards`](#bizcards) | :small_blue_diamond: [Issues](#issue)
+--- | --- | ---
+col 2 is      | centered      |   $12
+zebra stripes | are neat      |    $1
+col 4 is      | centered      |   $12
 
 ***
 Each topic area has links to suggested solutions (you can open these in a new window) sourced from:
