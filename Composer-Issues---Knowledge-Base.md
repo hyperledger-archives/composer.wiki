@@ -70,7 +70,7 @@ The state database is simply an indexed view into the chain’s transaction log,
 
 Source: http://hyperledger-fabric.readthedocs.io/en/release/ledger.html
 
-#### :card_index: [back to top](#top)  
+#### :card_index: [back to base camp :camping: ](#top)  
 
 <a name="bizcards"></a>
 
