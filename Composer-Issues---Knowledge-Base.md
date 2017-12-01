@@ -6,6 +6,8 @@ Using is easy-peasy :last_quarter_moon_with_face:  Check out topic areas (and re
 
 <a name="top"></a>
 
+***
+
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
 Colons can be used to align columns.
@@ -17,6 +19,7 @@ Colons can be used to align columns.
 | zebra stripes | are neat      |    $1 |
 | col 4 is      | centered      |   $12 |
 
+***
 Each topic area has links to suggested solutions (you can open these in a new window) sourced from:
 
 * **Documented Resolutions** 
