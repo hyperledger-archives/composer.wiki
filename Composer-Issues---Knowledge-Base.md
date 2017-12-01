@@ -80,7 +80,7 @@ A Business Network Card provides the means to connect to a Composer business net
 
 The benefits are that once you export a card, it is a portable card to connect to the Composer business network running on the blockchain network, so can be issued/given to someone (usually that real identity in that Organisation) to then transact on business network, on the blockchain network.
 
-#### :card_index: [back to top](#top)  
+#### :card_index: [back to base camp :camping: ](#top)   
 
 <a name="issue"></a>
 
@@ -99,4 +99,4 @@ You simply create a problem with the tag 'hyperledger-composer'  and provide:
 
 Thank you
 
-#### :card_index: [back to top](#top)  
+#### :card_index: [back to base camp :camping: ](#top)   
