@@ -1,6 +1,8 @@
 This Wiki is a knowledge base to help Composer folks having issues we class as  "_we've seen something similar before"_ :-)  :1st_place_medal:  :2nd_place_medal: :3rd_place_medal: :rocket: 
 
-Its grouped by Topic. Simply click on one - there's a brief description and a list of related issues. Click the 'back to top' link to return at any time to the topic index.
+Using is easy :last_quarter_moon_with_face:  Check out topic areas (and related issues). 
+
+Click the 'back to top' link to return at any time to the topic index.
 
 Each topic area has links to suggested solutions (you can open these in a new window) sourced from:
 
