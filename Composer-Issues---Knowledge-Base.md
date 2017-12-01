@@ -1,4 +1,4 @@
-This Wiki is a knowledge base to help Composer folks having issues we class as  "_we've seen something similar before"_ :-)  :1st_place_medal:  :2nd_place_medal: :3rd_place_medal: :rocket: :recycle: :sos: . The idea is we help steer you towards a resolution :ok_man: 
+This Wiki is a knowledge base to help Composer folks having issues we class as  "_we've seen something similar before"_ :-)  :1st_place_medal:  :2nd_place_medal: :3rd_place_medal: :rocket: :recycle: :sos: :face_with_head_bandage:. The idea is we help steer you towards a resolution :ok_man: 
 
 Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and check out related issues. 
 
@@ -10,11 +10,11 @@ Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and ch
 
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
-Colons can be used to align columns. :face_with_head_bandage: 
+Colons can be used to align columns. 
 
 | Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
-| :small_blue_diamond:   [Blockchain Recap](#recap)   | *  [Business Network Cards](#bizcards)| *   [Issues](#issue) |
+| :small_blue_diamond:   [Blockchain Recap](#recap)   | :small_blue_diamond: [Business Network Cards](#bizcards)| :small_blue_diamond:  [Issues](#issue) |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 | col 4 is      | centered      |   $12 |
