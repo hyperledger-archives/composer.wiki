@@ -7,8 +7,6 @@ Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and ch
 ***
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
-Colons can be used to align columns. 
-
 | Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
 | :small_blue_diamond:   [Blockchain Recap](#recap)   | :small_blue_diamond: [Business Network Cards](#bizcards)| :small_blue_diamond:  [Issues](#issue) |
