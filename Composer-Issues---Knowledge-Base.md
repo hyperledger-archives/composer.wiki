@@ -1,4 +1,4 @@
-This Wiki is a knowledge base to help Composer folks having issues we class as :-) > "we've seen something similar before" :-) !
+This Wiki is a knowledge base to help Composer folks having issues we class as :-) > "we've seen something similar before" :-) >!
 
 See list of topic areas below. Click on one, it will navigate you 'inline' to that topic breakout, you can check for answers there.
 
