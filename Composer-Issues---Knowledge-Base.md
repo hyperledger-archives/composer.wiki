@@ -1,17 +1,7 @@
 This Wiki is a knowledge base to help Composer folks having issues we class as  "_we've seen something similar before"_ :-)  :1st_place_medal:  :2nd_place_medal: :3rd_place_medal: :rocket: 
 
-Using is easy :last_quarter_moon_with_face:  Check out topic areas (and related issues). 
+Using is easy-peasy :last_quarter_moon_with_face:  Check out topic areas (and related issues). 
 
-Click the 'back to top' link to return at any time to the topic index.
-
-Each topic area has links to suggested solutions (you can open these in a new window) sourced from:
-
-* **Documented Resolutions** 
-* **Stack Overflow threads**
-* **Rocketchat threads**
-
-
-If you still have an issue,  see :link:  [here ](#issue)    
 
 
 <a name="top"></a>
@@ -26,6 +16,15 @@ Colons can be used to align columns.
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 | col 4 is      | centered      |   $12 |
+
+Each topic area has links to suggested solutions (you can open these in a new window) sourced from:
+
+* **Documented Resolutions** 
+* **Stack Overflow threads**
+* **Rocketchat threads**
+
+
+If you still have an issue,  see :link:  [here ](#issue)    
 
 
 LOTS OF TEXT
