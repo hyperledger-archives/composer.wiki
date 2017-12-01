@@ -33,7 +33,8 @@ LOTS OF TEXT
 
 
 
-1. Blockchain Quick Info  <a name="Blockchain"></a>
+<a name="Blockchain"></a>
+1. Blockchain Quick Info  
 
 There are two place which "store" data in Hyperledger Fabric:
 
