@@ -8,6 +8,7 @@ Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and ch
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
 :small_blue_diamond:   [**Blockchain Recap**](#recap) | :small_blue_diamond: [**Business Network Card**](#bizcards) | :small_blue_diamond: [**Issues**](#issue)
+--- | --- | ---
 col 2 is      | centered      |   $12
 stripes | are neat      |    $1
 col 4 is      | centered      |   $12
