@@ -2,7 +2,7 @@ This Wiki is a knowledge base to help Composer folks having issues we class as  
 
 Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and check out related issues. 
 
-
+:link: 
 
 <a name="top"></a>
 
@@ -14,7 +14,7 @@ Colons can be used to align columns.
 
 | Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
-| :small_blue_diamond:   [Blockchain Recap](#recap)   | :sm  [Business Network Cards](#bizcards)| :sm:  [Issues](#issue) |
+| :small_blue_diamond:   [Blockchain Recap](#recap)   | *  [Business Network Cards](#bizcards)| *   [Issues](#issue) |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 | col 4 is      | centered      |   $12 |
