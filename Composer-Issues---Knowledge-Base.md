@@ -82,7 +82,7 @@ The benefits are that once you export a card, it is a portable card to connect t
 
 Best practices with cards:
 
-When you create a card **file** on disk (eg. user4.card, networkAdmin.card) for the first time (eg, via CLI, a Playground export or using the APIs) - the file will most likely just have a single-use enrolment id and secret (as opposed to the certificate/key combo when). To populate the **card store** (ie in your credentials vault)  with the certificate/key info (so you can use it and be recognised by your Certificate of Authority or CA instance) - follow the sequence below:
+When you create a card **file** on disk (eg. user4.card, networkAdmin.card) for the first time (eg, via CLI, a Playground export or using the APIs) - the file will most likely just have a single-use enrolment id and secret (as opposed to the certificate/key combo when its been used before). To populate the **card store** (ie in your credentials vault)  with the certificate/key info (so you can use it and be recognised by your Certificate of Authority or CA instance) - follow the sequence below:
 
 * Import the card **file** (eg. composer card import --file networkAdmin.card` or `composer card import -f user4.card` ) into the CARD STORE (ie the only way to use the business network cards is to use either the CLI, Playground or the Composer APIs to actually import it into **your** card store  (credentials vault)
 * Ping the business network using that **imported** card (eg. composer network ping -c admin@tutorial-network` or `composer network ping -c user4@trade-network` - notice it refers to the business network) so that it gets 'used' and therefore downloads the credentials (cert/key combo) into your card store
