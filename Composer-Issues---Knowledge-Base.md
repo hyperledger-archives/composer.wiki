@@ -80,6 +80,16 @@ A Business Network Card provides the means to connect to a Composer business net
 
 The benefits are that once you export a card, it is a portable card to connect to the Composer business network running on the blockchain network, so can be issued/given to someone (usually that real identity in that Organisation) to then transact on business network, on the blockchain network.
 
+Best practices with cards:
+
+When you create a card file (eg. user4.card, networkAdmin.card) on disk for the first time (eg, from CLI, Playground export or using APIs) - it will most likely just have the single-use enrolment id and secret (as opposed to the certificate/key combo). To populate that card, with the certificate/key info (so the user can use it and be recognised by your Certificate of Authority or CA instance) - ensure you follow the sequence below:
+
+* Import the card (eg. composer card import --file networkAdmin.card` or `composer card import -f user4.card` ) into the CARD STORE (ie the only way to use the business network cards is to use either the CLI, Playground or the Composer APIs to actually import it into the cardstore 
+* Ping the business network using that card (eg. composer network ping -c admin@tutorial-network` or `composer network ping -c user4@trade-network` ) so that it gets 'used' and therefore downloads the credentials (cert/key combo) into the card store
+* Export the business network card (via Playground, CLI, APIs) to disk (eg. myfile.card). This is a file you can share (if you want someone else to use it  - and assuming of course this is the first time on this fabric blockchain network it is being imported :-) 
+
+When you create a card (either by starting a Business Network for the first time, or by issuing an identity) the card has a one time secret in it. The first time you use a card,  it connects with a one-time secret and then certificates are downloaded and the secret is no longer valid. If you attempt to re-use the card with the secret in it, it registers a different identity.
+
 More technical:
 
 Together, both `cards` and `client-data` directories are an integral part of the whole card structure. `client-data` is where the hlfv1 composer connector will store the identity credentials for a card (either by importing or when it enrolls an identity). eg for `admin@tutorial-network` it will have the usual client crypto artifacts eg. 'admin' xx-priv, xx-pub (It’s what was previously stored in ~/.composer-credentials). 
