@@ -7,7 +7,6 @@ Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and ch
 ***
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
-| Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
 | :small_blue_diamond:   [Blockchain Recap](#recap)   | :small_blue_diamond: [Business Network Cards](#bizcards)| :small_blue_diamond:  [Issues](#issue) |
 | col 2 is      | centered      |   $12 |
@@ -23,25 +22,6 @@ Each topic area has links to suggested solutions (you can open these in a new wi
 
 
 If you still have an issue,  see :link:  [here ](#issue)    
-
-
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-LOTS OF TEXT
-
 
 
 <a name="recap"></a>
