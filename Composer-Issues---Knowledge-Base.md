@@ -1,5 +1,4 @@
-This Wiki is a knowledge base to help Composer folks having issues we class as  "_we've seen something similar before"_ :-)  :1st_place_medal: 💪 🥇 👍 ! 
-
+This Wiki is a knowledge base to help Composer folks having issues we class as  "_we've seen something similar before"_ :-)  :1st_place_medal:  :2nd_place_medal: _place_medal: :3rd_place_medal: :rocket: 
 See list of topic areas below. Click on one ; it will navigate you 'inline' to that topic breakout, you can check for answers there.
 
 Each section has links to suggested solutions - you can open these in a new window:
