@@ -20,7 +20,7 @@ Colons can be used to align columns.
 
 | Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
-| :link:  [Blockchain Recap](#recap)   | :link:  [Blockchain Recap](#bizcards)| :link:  [Blockchain Recap](#recap) |
+| :link:  [Blockchain Recap](#recap)   | :link:  [Business Network Cards](#bizcards)| :link:  [Issues](#issue) |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 | col 4 is      | centered      |   $12 |
@@ -46,7 +46,7 @@ LOTS OF TEXT
 
 
 <a name="recap"></a>
-:information_source:  Blockchain Recap
+### :information_source:  Blockchain Recap
 
 There are two place which "store" data in Hyperledger Fabric:
 
@@ -68,7 +68,8 @@ Source: http://hyperledger-fabric.readthedocs.io/en/release/ledger.html
 :card_index: [back to top](#top)
 
 <a name="bizcards"></a>
-:information_source:  Business Network Cards
+
+### :information_source:  Business Network Cards
 
 A Business Network Card provides the means to connect to a Composer business network which runs in a Composer runtime container. It is only possible to access a Composer business network through a valid Business Network Card. It consists of a connection profile, some metadata for the identity using it, and ultimately, a set of credentials (certificate/private key). An identity can have one or more cards, to connect to one or more business networks.
 
@@ -78,7 +79,7 @@ The benefits are that once you export a card, it is a portable card to connect t
 
 <a name="issue"></a>
 
-:information_source:  Creating an Issue for a Composer problem
+### :information_source:  Creating an Issue for a Composer problem
 
 The best place to get it answered is actually on [Stack Overflow](https://stackoverflow.com/questions/tagged/hyperledger-composer). 
 
