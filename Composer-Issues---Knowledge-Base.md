@@ -14,7 +14,7 @@ Colons can be used to align columns.
 
 | Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
-| :sm  [Blockchain Recap](#recap)   | :sm  [Business Network Cards](#bizcards)| :sm:  [Issues](#issue) |
+| :small_blue_diamond:   [Blockchain Recap](#recap)   | :sm  [Business Network Cards](#bizcards)| :sm:  [Issues](#issue) |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 | col 4 is      | centered      |   $12 |
