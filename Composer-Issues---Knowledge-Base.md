@@ -48,7 +48,7 @@ LOTS OF TEXT
 
 ### :information_source:  Blockchain Recap
 
-There are two place which "store" data in Hyperledger Fabric:
+There are two place which "store" data in Hyperledger Fabric (the underlying blockchain infrastructure used by Composer):
 
     * the ledger
     * the state database ('World state')
