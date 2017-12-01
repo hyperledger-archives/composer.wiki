@@ -10,7 +10,7 @@ Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and ch
 
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
-Colons can be used to align columns.
+Colons can be used to align columns. :face_with_head_bandage: 
 
 | Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
