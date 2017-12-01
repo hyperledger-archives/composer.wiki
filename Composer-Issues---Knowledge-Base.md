@@ -2,12 +2,9 @@ This Wiki is a knowledge base to help Composer folks having issues we class as  
 
 Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and check out related issues. 
 
-:link: 
 
 <a name="top"></a>
-
 ***
-
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
 Colons can be used to align columns. 
