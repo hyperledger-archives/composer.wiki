@@ -12,12 +12,12 @@ If you still have an issue,  see link here on how to get help. the best place to
 
 Colons can be used to align columns.
 
-| Topic                                                                         |
-| ------------- |:-------------:| -----:| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 | col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 | col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 | zebra stripes | are neat      |    $1 |
-
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+| col 4 is      | centered      |   $12 |
 
 :link:  [Blockchain Recap](#Blockchain)
 
