@@ -1,6 +1,6 @@
 This Wiki is a knowledge base to help Composer folks having issues we class as  "_we've seen something similar before"_ :-)  :1st_place_medal:  :2nd_place_medal: :3rd_place_medal: :rocket: :recycle: :sos: :face_with_head_bandage:. The idea is we help steer you towards a resolution :ok_man: 
 
-Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and check out related issues. Failing that - you can create :small_blue_diamond: a [Issue](#issue)
+Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and check out related issues. Or you can create :small_blue_diamond: an [Issue](#issue)
 
 
 <a name="top"></a>
