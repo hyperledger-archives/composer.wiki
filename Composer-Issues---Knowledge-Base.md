@@ -14,12 +14,12 @@ Colons can be used to align columns.
 
 | Topic       | Topic         | Topic  |
 | ------------- |:-------------:| -----:|
-| :link:  [Blockchain Recap](#Blockchain)   | :link:  [Blockchain Recap](#Blockchain)| :link:  [Blockchain Recap](#Blockchain) |
+| :link:  [Blockchain Recap](#recap)   | :link:  [Blockchain Recap](#bizcards)| :link:  [Blockchain Recap](#recap) |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 | col 4 is      | centered      |   $12 |
 
-:link:  [Blockchain Recap](#Blockchain)
+:link:  [Blockchain Recap](#recap)
 
 
 LOTS OF TEXT
@@ -41,7 +41,7 @@ LOTS OF TEXT
 
 
 
-<a name="Blockchain"></a>
+<a name="recap"></a>
 :information_source:  Blockchain Recap
 
 There are two place which "store" data in Hyperledger Fabric:
@@ -60,3 +60,11 @@ The chain is a transaction log, structured as hash-linked blocks, where each blo
 The state database is simply an indexed view into the chain’s transaction log, it can therefore be regenerated from the chain at any time.
 
 Source: http://hyperledger-fabric.readthedocs.io/en/release/ledger.html
+
+:link:  [Business Network Cards](#bizcards)    Existing issues: 
+
+A Business Network Card provides the means to connect to a Composer business network which runs in a Composer runtime container. It is only possible to access a Composer business network through a valid Business Network Card. It consists of a connection profile, some metadata for the identity using it, and ultimately, a set of credentials (certificate/private key). An identity can have one or more cards, to connect to one or more business networks.
+
+The benefits are that once you export a card, it is a portable card to connect to the Composer business network running on the blockchain network, so can be issued/given to someone (usually that real identity in that Organisation) to then transact on business network, on the blockchain network.
+
+:card_index: [back to top](#top)
