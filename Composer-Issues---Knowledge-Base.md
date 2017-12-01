@@ -50,6 +50,7 @@ LOTS OF TEXT
 
 
 <a name="recap"></a>
+
 ### :information_source:  Blockchain Recap
 
 There are two place which "store" data in Hyperledger Fabric:
@@ -69,7 +70,7 @@ The state database is simply an indexed view into the chain’s transaction log,
 
 Source: http://hyperledger-fabric.readthedocs.io/en/release/ledger.html
 
-:card_index: [back to top](#top)
+### :card_index: [back to top](#top)
 
 <a name="bizcards"></a>
 
@@ -79,7 +80,7 @@ A Business Network Card provides the means to connect to a Composer business net
 
 The benefits are that once you export a card, it is a portable card to connect to the Composer business network running on the blockchain network, so can be issued/given to someone (usually that real identity in that Organisation) to then transact on business network, on the blockchain network.
 
-:card_index: [back to top](#top)
+### :card_index: [back to top](#top)
 
 <a name="issue"></a>
 
@@ -98,4 +99,4 @@ You simply create a problem with the tag 'hyperledger-composer'  and provide:
 
 Thank you
 
-:card_index: [back to top](#top)
+### :card_index: [back to top](#top)
