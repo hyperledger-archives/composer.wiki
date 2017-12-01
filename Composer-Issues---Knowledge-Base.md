@@ -12,7 +12,7 @@ If you still have an issue,  see link here on how to get help. the best place to
 
 Colons can be used to align columns.
 
-| Tables        | Are           | Cool  | Tables        | Are           | Cool  |
+| Topic                                                                         |
 | ------------- |:-------------:| -----:| ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 | col 2 is      | centered      |   $12 |
