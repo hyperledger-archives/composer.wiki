@@ -7,11 +7,9 @@ Using is easy-peasy :last_quarter_moon_with_face: - find your topic area, and ch
 ***
 ### :basecamp:  TOPIC INDEX   :basecamp:
 
-|:small_blue_diamond:   [**Blockchain Recap**](#recap) | :small_blue_diamond: [**Business Network Card**](#bizcards) | |:small_blue_diamond: [**Creating issues**](#issue) | :small_blue_diamond: | :small_blue_diamond: [**Filters**](#filters) |
+|:small_blue_diamond:   [**Blockchain Recap**](#recap) | :small_blue_diamond: [**Business Network Card**](#bizcards) | |:small_blue_diamond: [**Creating issues**](#issue) | :small_blue_diamond: [**Filters**](#filters) |
 | ------------- | -------------| ----- | ----- |
-
-| :small_blue_diamond: [**Help with Kubernetes**](#kubernetes) |  :small_blue_diamond: [**Multi Org Setup**](#bizcards) | :small_blue_diamond: [**Sample Networks**](#samples) | :small_blue_diamond: [**Upgrading Composer**](#bizcards) |
-
+| :small_blue_diamond: [**Help with Kubernetes**](#kubernetes) | :small_blue_diamond: [**Multi Org Setup**](#bizcards) | :small_blue_diamond: [**Sample Networks**](#samples) | :small_blue_diamond: [**Upgrading Composer**](#bizcards) |
 
 ***
 Each topic area has links to suggested solutions (you can open these in a new window) sourced from:
