@@ -12,6 +12,7 @@ ACLs - targeting multiple Transaction types in an ACL - Paul O'
 
 Wiki - Composer Knowledge Based Wiki - Paul O' - a look at resources to assist with finding resolutions/answers to common issues
 
+Docs - new Integrate data from SoR into blockchain (tutorial) - Paul O'
 Release Info:
 
 See https://github.com/hyperledger/composer/releases
