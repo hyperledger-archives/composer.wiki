@@ -4,11 +4,12 @@ Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 7th Decemb
 
 This week we will cover:
 
-Release 0.15.2 this week – 'breaking changes' ** https://github.com/hyperledger/composer/releases
+Release 0.16.1 status - ** https://github.com/hyperledger/composer/releases
 
 Agenda:
 
-New Release info Query and Filter Advanced Features - Fenglian Xu A set of fixes for Composer have also been added
+ACLs - targeting multiple Transaction types in an ACL - Paul O'
+Wiki - Knowledge Based Wiki - to assist with finding resolutions/answers to common issues
 
 Don't forget - Composer team's Conga Comics :-) https://congacomic.tumblr.com/
 
