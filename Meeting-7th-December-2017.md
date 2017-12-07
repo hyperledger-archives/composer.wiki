@@ -9,11 +9,12 @@ Release 0.16.1 status - ** https://github.com/hyperledger/composer/releases
 Agenda:
 
 ACLs - targeting multiple Transaction types in an ACL - Paul O'
-Wiki - Knowledge Based Wiki - to assist with finding resolutions/answers to common issues
+
+Wiki - Composer Knowledge Based Wiki - Paul O' - a look at resources to assist with finding resolutions/answers to common issues
 
 Don't forget - Composer team's Conga Comics :-) https://congacomic.tumblr.com/
 
-** Check out the Release notes (release availability will be posted on Rocketchat later today FYI).
+** Check out the Release notes (release availability will be posted on Rocketchat as soon as a release is made FYI).
 
 ** Please note that Meetings are alternated Wednesdays and Thursdays each week. ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calendar here
 
