@@ -4,13 +4,17 @@ Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 7th Decemb
 
 This week we will cover:
 
-Release 0.16.1 status - ** https://github.com/hyperledger/composer/releases
+
 
 Agenda:
 
 ACLs - targeting multiple Transaction types in an ACL - Paul O'
 
 Wiki - Composer Knowledge Based Wiki - Paul O' - a look at resources to assist with finding resolutions/answers to common issues
+
+Release Info:
+
+See https://github.com/hyperledger/composer/releases
 
 Don't forget - Composer team's Conga Comics :-) https://congacomic.tumblr.com/
 
