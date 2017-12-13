@@ -6,7 +6,8 @@ Release 0.16.2 planned this week – check out the Release notes (on Thurs) - ht
 
 Agenda items here
 
-* tba.
+* Dynamic ACLs using Transaction 
+* Release v0.16.2 this week
 
 ** Please note that Meetings are alternated Wednesdays and Thursdays each week. ie Schedule A (Thursday, above) or Schedule B (Wednesdays at 9am UTC, 10am UK, 5am ET, 2am PT) as per the calendar here
 
