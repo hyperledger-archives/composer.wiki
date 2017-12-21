@@ -6,7 +6,8 @@ This wiki is used to track communications, meetings, and events for the Hyperled
 
 ### **THURSDAY JANUARY 4TH 2018**
 
-** THE WHOLE COMPOSER TEAM WOULD LIKE TO WISH YOU AND YOUR FAMILIES A LOVELY CHRISTMAS AND ALL THE VERY BEST FOR 2018 !
+** :christmas_tree: :santa: :gift: :snowman_with_snow: 
+ THE WHOLE COMPOSER TEAM WOULD LIKE TO WISH YOU AND YOUR FAMILIES A LOVELY CHRISTMAS AND ALL THE VERY BEST FOR 2018 ! :christmas_tree: :santa: :gift: :snowman_with_snow: 
 
 # How we communicate
 
