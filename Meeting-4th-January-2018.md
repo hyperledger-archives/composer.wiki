@@ -9,9 +9,9 @@ https://github.com/hyperledger/composer/issues/3092
 This week we will cover:
 
 * External HTTP services from within a TP - Simon Stone
-* Release 0.17.0 planned next week – 'breaking changes' with new Fabric v1.1 ** - see below
+* Release 0.17.0 planned next week – for working with new Fabric preview v1.1 ** - see below
 
-In General: v0.16.2 (current) is the stable, recommended Composer release when using Hyperledger Fabric v1.0.x. If you're looking to use preview release of Hyperledger Fabric v1.1 with its early release NodeJs chaincode support, you will need to be using Composer v0.17.0 as a minimum.
+In General: v0.16.2 (current) is the stable, recommended Composer release for working on projects, using Hyperledger Fabric v1.0.x. If you're looking to use early preview release of Hyperledger Fabric v1.1 with its early release NodeJs chaincode support, you will need to be using Composer v0.17.0 as a minimum.
 
 Don't forget - Composer team's Conga Comics :-) https://congacomic.tumblr.com/
 
