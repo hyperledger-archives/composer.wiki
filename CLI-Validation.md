@@ -28,9 +28,11 @@ Obtain two BNA files from ['unstable' Composer Playground on Bluemix](http://com
 ### CLI Commands
 
 1) Build a new BNA file
-    - unzip the exported BNA file
-    - delete the original BNA file  
-    - build a BNA by targeting the folder that was created on unzip ``` composer archive create -t dir -a my-basic-sample.bna -n network ```
+    - create a directory  `mkdir cli-tests && cd cli-tests`
+    - move the exported file into there with something like `mv ~/Downloads/basic-sample-network.bna .` 
+    - unzip the exported BNA file with something like `unzip basic-sample-network.bna`
+    - delete the original BNA file with something like `rm basic-sample-network.bna`
+    - build a BNA by targeting the folder that was created on unzip ``` composer archive create -t dir -a my-basic-sample.bna -n . ```
 
 2) Install a business network with a card at Fabric
     ``` composer runtime install --card PeerAdmin@hlfv1 --businessNetworkName my-basic-sample ```
