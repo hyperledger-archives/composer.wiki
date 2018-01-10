@@ -4,11 +4,7 @@ This wiki is used to track communications, meetings, and events for the Hyperled
 
 ### **NOTE THAT THE NEXT COMPOSER COMMUNITY CALL IS NOW ON**
 
-### **THURSDAY JANUARY 4TH 2018**
-
-**:christmas_tree: :santa: :gift: :snowman_with_snow:  THE WHOLE COMPOSER TEAM WOULD LIKE TO WISH YOU** 
-**:christmas_tree: :santa: :gift: :snowman_with_snow: AND YOUR FAMILIES A LOVELY CHRISTMAS AND ALL THE VERY BEST** 
-**:christmas_tree: :santa: :gift: :snowman_with_snow: FOR 2018 !**
+### **THURSDAY JANUARY 10TH 2018**
 
 # How we communicate
 
