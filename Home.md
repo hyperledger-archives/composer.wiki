@@ -2,10 +2,6 @@ Welcome to the Hyperledger Composer wiki!
 
 This wiki is used to track communications, meetings, and events for the Hyperledger Composer community.
 
-### **NOTE THAT THE NEXT COMPOSER COMMUNITY CALL IS NOW ON**
-
-### **THURSDAY JANUARY 10TH 2018**
-
 # How we communicate
 
 Join the Community Call (weekly, but on alternate Wednesdays and Thursdays**) -> Join via Zoom Conferencing https://zoom.us/j/441168172 
