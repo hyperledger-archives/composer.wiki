@@ -1,6 +1,6 @@
 Welcome to the Hyperledger Composer wiki!
 
-This wiki is used to track communications, meetings, and events for the Hyperledger Composer community.
+This wiki is used to track communications, meetings, and events for the Hyperledger Composer community. See link in the sidebar on the right for next Meeting agenda.
 
 # How we communicate
 
