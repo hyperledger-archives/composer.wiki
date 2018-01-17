@@ -16,9 +16,9 @@ https://github.com/hyperledger/composer/releases/
 
 * Composer Improvement Proposals (open for discussion on the call): 
 
-     -- Chaincode governance/deployment https://github.com/hyperledger/composer/issues/3160
-     -- Improve Angular Generator for skeleton app  https://github.com/hyperledger/composer/issues/3136
-     -- Auto-generate CouchDB indexes for Composer queries  https://github.com/hyperledger/composer/issues/3152 
+        * Chaincode governance/deployment https://github.com/hyperledger/composer/issues/3160
+        * Improve Angular Generator for skeleton app  https://github.com/hyperledger/composer/issues/3136
+        * Auto-generate CouchDB indexes for Composer queries  https://github.com/hyperledger/composer/issues/3152 
 
 
 
