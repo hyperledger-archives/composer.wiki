@@ -14,16 +14,16 @@ You can tweet us by using the [#Hyperledger #Composer](https://twitter.com/searc
 
 # Community Call Meetings
 
-We have a weekly community call meeting where we discuss:
+We have a weekly community call (see next agenda top right) meeting where we discuss:
 
 * What's new - what work has gone in recently, a "show and tell" of what we have achieved.
 * Retrospective - what has been going well, or not so well, and how can we improve?
 * What's coming - what are we planning to do next, review designs for future work, etc.
 
-** The Community calls run on an alternating call schedule. We are running the calls on an alternating schedule as we would like to ensure that everyone gets a chance to participate - regardless of their timezone 😄 
+** The Community calls run on an alternating call schedule (each week). We are running the calls on an alternating schedule as we would like to ensure that everyone gets a chance to participate - regardless of their timezone 😄 
 
-Week (A) meetings are held at 5pm UTC (5pm UK, 12pm ET, 9am PT). 
-Week (B) meetings are held at 10am UTC (10am UK, 2:30pm IST, 5pm CST). 
+Week (schedule A) meetings are held at 5pm UTC (5pm UK, 12pm ET, 9am PT). 
+Week (schedule B) meetings are held at 10am UTC (10am UK, 2:30pm IST, 5pm CST). 
 
 Note - UTC time (-1hr vis-a-vis UK) changes Mar 25th 2018.
 
