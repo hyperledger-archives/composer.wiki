@@ -22,6 +22,7 @@ We wish to validate all core aspects:
  - [Playground](https://github.com/hyperledger/composer/wiki/PlaygroundValidation)
  - [CLI](https://github.com/hyperledger/composer/wiki/CLI-Validation)
  - [REST Server](https://github.com/hyperledger/composer/wiki/REST-Server)
+ - [VSCode Plugin](https://github.com/hyperledger/composer/wiki/VSCode-Plugin)
 
 Each link above will provide a guide for validation purposes. It should be possible to follow the guides without reaching an error case. Upon completion of the above valiadtion guides, and in the presence of a clean build, we can progress to the release phase.
 
