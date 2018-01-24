@@ -12,7 +12,9 @@ It is most often installed using `npm install -g composer-rest-server` and the c
 The REST server uses the [Loopback](https://loopback.io/doc/en/lb2/index.html) framework to dynamically create a REST API for clients to interact with and co-operates with code in the [loopback-connector-composer](https://github.com/hyperledger/composer/tree/master/packages/loopback-connector-composer) package in order to provide the service. 
 
 ## Code detail - What?
-The REST server is most often run from the command line (although there is capability for expert Loopback users to run it from their own modules.
+The REST server is most often run from the command line although there is capability for expert Loopback users to run it from their own modules.
 LoopBack uses Javascript model objects to represent back-end data sources such as Blockchain business networks. The REST server takes advantage of this by querying the business network to retrieve the Business Network Definition from which is can then create a custom model which can then be used to generate a REST API.
+
+When the server starts, it uses connection info in the composer.json file to determine which business network to connect to. It augments the auto-generated model with other system-specific objects (cards, identities etc.) specified in the model-config.json file before making the call to boot the loopback application.
 
 ## How to enable trace/log
