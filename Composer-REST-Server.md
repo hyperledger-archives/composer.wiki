@@ -18,8 +18,8 @@ LoopBack uses Javascript model objects to represent back-end data sources such a
 When the server starts, it uses connection info in the composer.json file to determine which business network to connect to. It augments the auto-generated model with other system-specific objects (cards, identities etc.) specified in the model-config.json file before making the call to boot the loopback application.
 
 The call to boot the loopback application runs the scripts defined in the [boot](https://github.com/hyperledger/composer/tree/master/packages/composer-rest-server/server/boot) dir (in alphabetical order!) which allows us to perform custom initialization.  
-- [authenticate.js](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/authentication.js) is run first and enables auth if the user has specified it on the command line
-- [composer-discovery](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-discovery.js) is run next and connects to the network (using collected config), parses them and creates new Loopback models which are finally [registered](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-discovery.js#L780-L784) with the Loopback connector.
+1. [authenticate.js](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/authentication.js) is run first and enables auth if the user has specified it on the command line
+2. [composer-discovery](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-discovery.js) is run next and connects to the network (using collected config), parses them and creates new Loopback models which are finally [registered](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-discovery.js#L780-L784) with the Loopback connector.
 This is the most complex of the boot scripts and uses code in the [loopback-connector-composer](https://github.com/hyperledger/composer/tree/master/packages/loopback-connector-composer) module to connect to the network (by implementing the Loopback Connector interface). 
 [businessnetworkconnector.js](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-composer/lib/businessnetworkconnector.js) contains the code that implements the connection and retrieval of the model and uses [businessnetworkconnector](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-composer/lib/businessnetworkconnector.js) as a convenience wrapper around a normal Composer BusinessNetworkConnection.
 
@@ -29,7 +29,7 @@ This discovery class also uses a few classes out of the [composer-common](https:
 - ModelUtil convenience methods
 - QueryAnalyzer convenience methods
 
-- [composer-runtime.js](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-runtime.js) only does anything if multi-user mode is enabled and adds a function hook for all REST methods that loads the ID and secret from the logged in user and adds a card to a local store for future use.
-- [root.js](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/root.js) is run last to set up the route to the `\explorer` path on the server
+3. [composer-runtime.js](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-runtime.js) only does anything if multi-user mode is enabled and adds a function hook for all REST methods that loads the ID and secret from the logged in user and adds a card to a local store for future use.
+4. [root.js](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/root.js) is run last to set up the route to the `\explorer` path on the server
 
 ## How to enable trace/log
