@@ -1,4 +1,4 @@
-Next Community Call:
+# Next Community Call:
 
 [Jan 24th - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-24th-January-2018)
 
