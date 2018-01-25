@@ -68,6 +68,79 @@ The connector also uses code in [filterparser.js](https://github.com/hyperledger
 The composer connector was built according to guidelines documented [here](https://loopback.io/doc/en/lb2/Building-a-connector.html)
 
 
-
-
 ## How to enable trace/log
+The most useful trace to enable is in the loopback connector.  Doing this will show the calls that are made from the loopback application to the Composer API.  
+To enable trace set the `DEBUG` environment variable to `loopback:connector:composer` before starting the rest server. 
+
+Here is some sample output from enabling this logging and creating a new asset using the REST server.
+
+```
+$ export DEBUG=loopback:connector:composer
+$ composer-rest-server
+? Enter the name of the business network card to use: dpnadmin
+? Specify if you want namespaces in the generated REST API: never use namespaces
+? Specify if you want to enable authentication for the REST API using Passport: No
+? Specify if you want to enable event publication over WebSockets: Yes
+? Specify if you want to enable TLS security for the REST API: No
+
+To restart the REST server using the same options, issue the following command:
+   composer-rest-server -c dpnadmin -n never -w true
+
+  loopback:connector:composer initialize +0ms
+  loopback:connector:composer createConnector +1ms
+  loopback:connector:composer constructor +0ms
+  loopback:connector:composer BusinessNetworkConnectionWrapper { name: 'composer',
+  connector: 
+   { createConnector: [Function: createConnector],
+     initialize: [Function: initialize] },
+  card: 'dpnadmin',
+  cardStore: undefined,
+  namespaces: 'never',
+  multiuser: false,
+  fs: undefined,
+  wallet: undefined,
+  debug: false } +2ms
+  loopback:connector:composer connect +58ms
+  loopback:connector:composer connect +0ms
+Discovering types from business network definition ...
+  loopback:connector:composer discoverClassDeclarations {} +12ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer discoverModelDefinitions returning list of model class declarations [ { type: 'table', name: 'LandTitle', namespaces: false },
+  { type: 'table', name: 'SalesAgreement', namespaces: false },
+  { type: 'table', name: 'Person', namespaces: false },
+  { type: 'table',
+    name: 'RegisterPropertyForSale',
+    namespaces: false } ] +898ms
+  loopback:connector:composer discoverQueries null +1ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer ensureConnected +0ms
+Discovered types from business network definition
+Generating schemas for all types in business network definition ...
+  loopback:connector:composer discoverSchemas LandTitle { visited: {}, associations: true } +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer discoverSchemas SalesAgreement { visited: {}, associations: true } +1ms
+  loopback:connector:composer ensureConnected +1ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer discoverSchemas Person { visited: {}, associations: true } +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer discoverSchemas RegisterPropertyForSale { visited: {}, associations: true } +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer ensureConnected +0ms
+Generated schemas for all types in business network definition
+Adding schemas for all types to Loopback ...
+Added schemas for all types to Loopback
+Web server listening at: http://localhost:3000
+Browse your REST API at http://localhost:3000/explorer
+  loopback:connector:composer create LandTitle { '$class': 'net.biz.digitalPropertyNetwork.LandTitle',
+  titleId: 'AnotherTitle',
+  owner: 'Me2',
+  information: 'Here is some information',
+  forSale: true } { accessToken: undefined } +24s
+  loopback:connector:composer getComposerModelName LandTitle +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer ensureConnected +0ms
+  loopback:connector:composer getRegistryForModel net.biz.digitalPropertyNetwork.LandTitle +3ms
+```
