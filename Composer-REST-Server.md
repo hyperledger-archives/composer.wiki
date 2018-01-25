@@ -14,6 +14,8 @@ The REST server uses the [Loopback](https://loopback.io/doc/en/lb2/index.html) f
 
 An overall diagram showing the component interactions is below.
 
+![Composer-REST-Server](https://github.com/samjsmith/BlockchainWork/blob/master/ComposerRESTServer.png)
+
 ## Code detail - What?
 
 The REST server is most often run from the command line although there is capability for expert Loopback users to run it from their own modules.
