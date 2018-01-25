@@ -60,7 +60,10 @@ This discovery class also uses a few classes out of the [composer-common](https:
 At this stage it's worthwhile looking at the loopback-connector-composer module since this is where the actual work of running Composer APIs is done. It's the module that implements the interactions between NodeJS and the backend fabric and is responsible for mapping model methods to Composer API calls.
 
 The connector is run from the loopback framework calling the `initialize` function that's exported from [index.js](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-composer/index.js)
-This then constructs a [businessnetworkconnector.js](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-composer/lib/businessnetworkconnector.js) and once available the `connect` function is called which gets the class setup to service function requests to the Composer API when requested via Loopback from the REST server.
+
+This then constructs a [businessnetworkconnector.js](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-composer/lib/businessnetworkconnector.js) and once available the `connect` function is called which gets the class set up to make function requests to the Composer API when requested via Loopback from the REST server.
+
+The connector also uses code in [filterparser.js](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-composer/lib/filterparser.js) to deal with queries that have been discovered from the business network and which have been transformed into Loopback filters. 
 
 The composer connector was built according to guidelines documented [here](https://loopback.io/doc/en/lb2/Building-a-connector.html)
 
