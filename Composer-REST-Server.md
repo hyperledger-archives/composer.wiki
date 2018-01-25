@@ -22,10 +22,12 @@ The call to boot the loopback application runs the scripts defined in the [boot]
 2. [composer-discovery](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-discovery.js) is run next and connects to the network (using collected config), parses them and creates new Loopback models which are finally [registered](https://github.com/hyperledger/composer/blob/master/packages/composer-rest-server/server/boot/composer-discovery.js#L780-L784) with the Loopback connector.
 
 This is the most complex of the boot scripts and uses code in the [loopback-connector-composer](https://github.com/hyperledger/composer/tree/master/packages/loopback-connector-composer) module to connect to the network (by implementing the Loopback Connector interface). 
+
+
 [businessnetworkconnector.js](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-
 composer/lib/businessnetworkconnector.js) contains the code that implements the connection and retrieval of the model and uses [businessnetworkconnector](https://github.com/hyperledger/composer/blob/master/packages/loopback-connector-composer/lib/businessnetworkconnector.js) as a convenience wrapper around a normal Composer BusinessNetworkConnection.
 
-    This discovery class also uses a few classes out of the [composer-common](https://github.com/hyperledger/composer/blob/master/packages/composer-common) module including
+This discovery class also uses a few classes out of the [composer-common](https://github.com/hyperledger/composer/blob/master/packages/composer-common) module including
     - [IdCard](https://github.com/hyperledger/composer/blob/master/packages/composer-common/lib/idcard.js) to read the details of an IdCard from an archive
     - [LoopbackVisitor](https://github.com/hyperledger/composer/blob/master/packages/composer-common/lib/codegen/fromcto/loopback/loopbackvisitor.js) convenience methods 
     - [ModelUtil](https://github.com/hyperledger/composer/blob/master/packages/composer-common/lib/modelutil.js) convenience methods
