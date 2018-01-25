@@ -71,7 +71,8 @@ The composer connector was built according to guidelines documented [here](https
 ## How to enable trace/log
 The most useful trace to enable is in the loopback connector.  Doing this will show the calls that are made from the loopback application to the Composer API.  
 To enable trace set the DEBUG environment variable before starting the rest server using
-`$ export DEBUG=loopback:connector:composer`
+
+```$ export DEBUG=loopback:connector:composer```
 
 Here is some sample output from enabling this logging and creating a new asset using the REST server.
 
