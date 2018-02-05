@@ -56,6 +56,7 @@ Important points to note
 - Note that `type` from the 0.16.x is now `x-type` in the CCP. This also applies to the embedded and web connectors. This is the reason composer cannot delete cards in the card store that were put there by 0.16.x version. It also means that unit tests will fail if you upgrade from 0.16.x to master as the embedded profile needs to be changed.
 - You have to have a client section, eg org will add their own definitions
 - The peer roles all default to true unless specified otherwise
-- The connector continues to send a query request to a single peer, but it may not be guaranteed at this time to be the first peer defined. It could go to any peer in any org.
+- The connector continues to send a query request to a single peer and it will be a peer in the clients organisation but not necessarily the first defined one. 
 - Composer can only support a single channel interaction and as such if a CCP has multiple channels defined it will choose the first defined one (hopefully :-) )
+- If you want to control what peers are used for query and what peers are used for chaincode events for example you should do this by setting the peer roles to false as required. 
 
