@@ -3,6 +3,7 @@ Connection profiles are used by client side applications, playground, The rest s
 - embedded
 - web
 - hlfv1
+
 A connection profile defines which connector to use and then also provides information about what to connect to and how, if required.
 The connection profile format is different between 0.16.x and master. The format of each branch will be discussed separately.
 In the case of the embedded and web connectors, their connection profiles are simple. A 0.16.x version for embedded and web look like
