@@ -2,3 +2,4 @@
 This serves as a landing page for other pages that provide information on how Hyperledger Composer components work.
 
 - [Composer REST Server](Composer-REST-Server)
+- [Connection Profiles](Connection Profiles)
