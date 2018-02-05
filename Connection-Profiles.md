@@ -45,9 +45,9 @@ So what's different
 - The hlfv1 connector doesn't parse the connection profile, it is all done by the node-sdk. The connector will retrieve information from the node-sdk about the configuration to help it interact with the fabric appropriately where necessary
 - A common connection profile describes all elements of the network, All the peers and their roles, all the orderers, all the ca's, all the organisations and all the channels.
 Although we don't own the specification of these connection profiles anymore we have tried to provide some helpful documentation in our next docs. The single org tutorial and the multi-org tutorial provide examples and information as well as the connection profile reference (which also has a link to information in the node-sdk documentation).
-[single-org](https://hyperledger.github.io/composer/next/tutorials/deploy-to-fabric-single-org)
-[multi-org](https://hyperledger.github.io/composer/next/tutorials/deploy-to-fabric-multi-org)
-[reference](https://hyperledger.github.io/composer/next/reference/connectionprofile)
+- [single-org](https://hyperledger.github.io/composer/next/tutorials/deploy-to-fabric-single-org)
+- [multi-org](https://hyperledger.github.io/composer/next/tutorials/deploy-to-fabric-multi-org)
+- [reference](https://hyperledger.github.io/composer/next/reference/connectionprofile)
 
 Important points to note
 - all composer specific extensions to the profile format start with 'x-' for example
