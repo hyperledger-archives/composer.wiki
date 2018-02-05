@@ -20,3 +20,20 @@ In the case of the embedded and web connectors, their connection profiles are si
 
 ```
 The master branch versions are almost identical except you replace `type` with `'x-type'`. Note you must surround x-type with single quotes.
+Parsing of the embedded and web connection profiles are trival. The composer code has to parse just the basics of the connection profile (ie the type) to determine which connector should be used and will thus parse the rest of the connection profile. The embedded and web connectors don't make any further use of the connection profiles.
+## 0.16.x Connection Profiles for hyperledger fabric
+The format of these connection profiles are 'owned' by the composer codebase. 
+`composer-connector-hlfv1/lib/hlfconnectionmanager.js` has code that parses hlfv1 connection profiles and creates all the required node-sdk objects required to communicate with a hyperledger fabric.
+details of the structure of the connection profile can be found in the composer reference documentation.
+[0.16.x Connection Profiles](https://hyperledger.github.io/composer/reference/connectionprofile)
+- Although orderers is specified as an array and thus you can specify more than 1 orderer, the limitation in the node-sdk is that only the first orderer listed is used. There is no failover
+### How many connection profiles do I need ?
+Consider a fabric network that has multiple organisations. Each organisation will need to be able to install chaincode on their peers and each organisation will need to be able to transact or query on that network. Therefore each organisation will need a connection profile to install to only their peers and then they will need a different connection profile in order to transact/query on the business network. Finally it needs to be agreed who has the ability to start a network, and whoever that is will require a different connection profile again.
+The multi-org tutorial describes the connection profile needs [multi-org](https://hyperledger.github.io/composer/tutorials/deploy-to-fabric-multi-org).
+But here are some things that are worth pointing out
+- a chaincode install connection profile in theory doesn't require an orderer definition but is unlikely to successfully parse (not tried it :-) )
+- a chaincode install connection profile should only list the peers for the owners organisation it targets
+- a transact/query connection profile should only define the MSPid for the owners organisation. 
+- a transact/query connection profile will list peers for the specific organisation as well as peers in other organisations. For peers in the owners organisation you should specify the peers `eventURL` property. For peers in the other organisations, unless you know you specifically have the authority to do so, you should not specify the `eventURL` property.
+
+
