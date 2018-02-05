@@ -38,7 +38,7 @@ But here are some things that are worth pointing out
 - a transact/query connection profile will list peers for the specific organisation as well as peers in other organisations. For peers in the owners organisation you should specify the peers `eventURL` property. For peers in the other organisations, unless you know you specifically have the authority to do so, you should not specify the `eventURL` property.
 - a query request is only ever sent to the first peer defined in the connection profile.
 ## Master 'Common Connection Profiles' for hyperledger fabric 1.1
-As you can see it's a pain to have to maintain so many connection profiles for different tasks. The goal of the common connection profile was 2 fold
+As you can see it's a pain to have to maintain so many connection profiles for different tasks. Some of the goals of the common connection profile was to solve
 - To address the multiple profile problem
 - To move the concept of a connection profile into hyperledger fabric
 Further work will hopefully be done in the future where there is no need to a connection profile file. You should be able to get the latest information from the fabric network. This will address the issue of how to handle a network that changes. Currently everyone needs to update their connection profile as the network changes (eg a new organisation joins the network).
@@ -51,6 +51,7 @@ Although we don't own the specification of these connection profiles anymore we 
    - [reference](https://hyperledger.github.io/composer/next/reference/connectionprofile)
 
 Important points to note
+- Common connection profiles can be defined as YAML or JSON. Composer supports the YAML format when creating a business network card, but converts it to JSON and it is always stored in the card store as JSON and also when exported
 - all composer specific extensions to the profile format start with 'x-' for example
 `x-type`, `x-commit-timeout`, `x-hsm`.
 - Note that `type` from the 0.16.x is now `x-type` in the CCP. This also applies to the embedded and web connectors. This is the reason composer cannot delete cards in the card store that were put there by 0.16.x version. It also means that unit tests will fail if you upgrade from 0.16.x to master as the embedded profile needs to be changed.
