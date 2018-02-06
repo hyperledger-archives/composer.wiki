@@ -17,6 +17,7 @@ https://github.com/hyperledger/composer/releases/
 AGENDA:
 
 Composer Improvement Proposals to discuss on call: 
+
 * Allow Business Network cards to be stored remotely:  https://github.com/hyperledger/composer/issues/3121 
 * See also https://github.com/hyperledger/composer/issues/3217 and https://github.com/hyperledger/composer/issues/3216
 * Enable Composer Txn Processors to call Fabric SHIM APIs https://github.com/hyperledger/composer/issues/3120  
