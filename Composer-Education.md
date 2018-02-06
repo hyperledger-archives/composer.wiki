@@ -3,4 +3,5 @@ This serves as a landing page for other pages that provide information on how Hy
 
 - [Composer REST Server](Composer-REST-Server)
 - [[Connection Profiles|Connection Profiles]]
+- [[HSM Support|HSM Support]]
 - [[HLFV1 runtime bridge|HLFV1 runtime bridge]]
