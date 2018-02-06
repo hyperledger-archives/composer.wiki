@@ -7,10 +7,10 @@ Current Release Info:
 * Release 0.16.3 = current Composer release  – release to use with Fabric v1.0.x - for current projects or pilots
 * Release 0.17.3  = ‘Composer.Next’ release – use this to try out new Fabric v1.1 ‘Alpha’ (‘Fabric.next’) release
      * Suggest to do a ‘teardown’ of ‘old’ 1.1-preview docker containers (using standard script in fabric-tools directory)
-       This is because **>0.17.3** will NOT work with v1.1-preview Fabric) docker containers (that only works w/earlier 
-       v0.17.2/17.1/17.0 releases)
+       - this is because **>0.17.3** will NOT work with v1.1-preview Fabric docker containers ('preview' only works 
+         w/earlier v0.17.2/17.1/17.0 releases)
 
-* ‘next’ release for 0.17.x stream is 0.17.4 (due Thurs 8th  Feb): As always, latest release info will be here – 
+* ‘next’ release for 0.17.x stream is 0.17.4 (due Thurs 8th Feb): As always, latest release info will be here – 
 https://github.com/hyperledger/composer/releases/ 
 
 
