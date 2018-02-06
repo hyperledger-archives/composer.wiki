@@ -73,3 +73,22 @@ There is a difference between capabilities between 0.16.x and next. In 0.16.x Co
 
 ### integrated and functional test changes
 Both of these now test the HSM capability using something called `softhsm`. It is important to note that we use softhsm 2.0.0 rather than the latest release. The reason for this is that newer versions of softhsm autogenerate slot numbers when you initialise them making it more of a pain to automate. 2.0.0 honoured the slot number you wanted to use when you initialise hsm. Also for completeness I believe this is the version that fabric uses for their tests.
+
+## Installing softhsm locally.
+This is taken from the travis build scripts. For Mac users, sorry someone else needs to provide details here and there's no point trying to do this on windows
+```
+# install softhsm
+mkdir softhsm
+cd softhsm
+curl -O https://dist.opendnssec.org/source/softhsm-2.0.0.tar.gz
+tar -xvf softhsm-2.0.0.tar.gz
+cd softhsm-2.0.0
+./configure --disable-non-paged-memory --disable-gost
+make
+sudo make install
+
+# now configure slot 0 with pin
+sudo mkdir -p /var/lib/softhsm/tokens
+sudo chmod 777 /var/lib/softhsm/tokens
+softhsm2-util --init-token --slot 0 --label "ForComposer" --so-pin 1234 --pin 98765432
+```
