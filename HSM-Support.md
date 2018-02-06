@@ -106,6 +106,7 @@ I will leave it as an exercise to work out the sequence of steps required to not
 ## Installing softhsm locally.
 This is taken from the travis build scripts. For Mac users, sorry someone else needs to provide details here and there's no point trying to do this on windows
 ```
+sudo apt-get -y install libssl-dev
 # install softhsm
 mkdir softhsm
 cd softhsm
