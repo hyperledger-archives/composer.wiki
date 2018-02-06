@@ -1,5 +1,5 @@
 ## What is a HSM
-Hardware Security Module. It is a hardware cryptographic engine and a key store for storing private keys. You never want to give anyone your private key. Doing so compromises your security. Having access to a private key, for example, allows the user to decrypt messages intended only for you, allows you to impersonate that other person, gives access to data you shouldn't be allowed to access.
+Hardware Security Module. It is a hardware cryptographic engine and a key store for storing private keys. You never want to give anyone your private key. Doing so compromises your security. Having access to a private key, for example, allows you to decrypt messages intended only for the private key owner, allows you to impersonate that other person, gives access to data you shouldn't be allowed to access.
 Storing private keys on disk is only as secure as the access the operating system allows you to define. Storing private keys in a HSM provides far more security
 
 ## How do you interact with an HSM
