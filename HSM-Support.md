@@ -104,7 +104,7 @@ This relies on the fact that you are allowed to enroll admin multiple times. If 
 I will leave it as an exercise to work out the sequence of steps required to not use the fabric bootstrap registrar but rather a different identity (using just the Composer CLI commands, not the fabric-ca-client)
 
 ## Playground
-No explicit support for playground is being done.
+No explicit support for playground in either release.
 
 ## Installing softhsm locally.
 This is taken from the travis build scripts. For Mac users, sorry someone else needs to provide details here and there's no point trying to do this on windows
