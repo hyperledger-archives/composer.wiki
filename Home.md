@@ -3,7 +3,7 @@
 This wiki is used to track useful information about Hyperledger Composer for the Community.
 Check out the sidebar on the right for links to specific topics.
 
-The current release info for Hyperledger Composer is summarised below - more info on content, fixes [**here**](https://github.com/hyperledger/composer/releases):
+The current release info for Hyperledger Composer is summarised below - more info on content, fixes etc can be found on the Release page [**here**](https://github.com/hyperledger/composer/releases):
 
 
 | Release Stream | Current Version | Release Notes  | Github | Docs Site | Fabric Version
