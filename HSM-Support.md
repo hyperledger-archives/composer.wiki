@@ -125,4 +125,4 @@ sudo mkdir -p /var/lib/softhsm/tokens
 sudo chmod 777 /var/lib/softhsm/tokens
 softhsm2-util --init-token --slot 0 --label "ForComposer" --so-pin 1234 --pin 98765432
 ```
-the library can be found at `/usr/local/lib/softhsm/libsofthsm2.so`
+the library can be found at `/usr/local/lib/softhsm/libsofthsm2.so` and this is the library you need to supply for the HSM library property or specify it in an environment variable and reference that environment variable in the connection profile as per the documentation.
