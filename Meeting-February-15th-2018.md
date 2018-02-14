@@ -6,16 +6,15 @@ Agenda:
 
 This week we will cover:
 
-    As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
+* As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
 AGENDA:
     
-    ** Composer Improvement Proposals (open for discussion):**
-    
-    Improve/Simplify Vehicle Lifecycle Demo app:  https://github.com/hyperledger/composer/issues/3130 
-    Composer’s VSCode Editor Extensions: Unit/Sys Tests https://github.com/hyperledger/composer/issues/3158 
+** Composer Improvement Proposals (open for discussion):**
 
-        
+tba
+
+
 The Community calls run on an alternating call schedule:
 
 Week (schedule A) meetings are held on Thursdays at 5pm UTC (5pm UK, 12pm ET, 9am PT). Week (schedule B) meetings are held on Wednesdays at 10am UTC (10am UK, 2:30pm IST, 5pm CST).
