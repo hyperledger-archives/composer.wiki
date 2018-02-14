@@ -24,6 +24,8 @@ Week (schedule B) meetings are held on Wednesdays at 10am UTC (10am UK, 2:30pm I
 
 Note - UTC time (-1hr vis-a-vis UK) changes Mar 25th 2018.
 
+***
+
 ### How to join:
 
 
