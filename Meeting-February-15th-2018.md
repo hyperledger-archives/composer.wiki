@@ -11,7 +11,7 @@ This week we will cover:
 - Angular Generator - Work in Progress and Designs (Shaun / Ellis)
 - Multi-Org on separate machines - Demo and Tips  (Rob T/Paul)
 
-- Release: Plan is to release v0.17.5 this Thursday
+- Release: Plan is to release v0.17.5 this Thursday - Release info [here](https://github.com/hyperledger/composer/releases)
 
 ***
 
