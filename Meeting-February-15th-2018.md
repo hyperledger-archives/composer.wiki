@@ -8,9 +8,10 @@ This week we will cover:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
+- Angular Generator - Work in Progress and Designs (Shaun / Ellis)
+- Multi-Org on separate machines - Demo and Tips  (Rob T/Paul)
 
-tba
-
+- Release: Plan is to release v0.17.5 this Thursday
 
 ***
 
@@ -22,7 +23,7 @@ Week (schedule A) meetings are held on Thursdays at 5pm UTC (5pm UK, 12pm ET, 9a
 
 Week (schedule B) meetings are held on Wednesdays at 10am UTC (10am UK, 2:30pm IST, 5pm CST).
 
-Note - UTC time (-1hr vis-a-vis UK) changes Mar 25th 2018.
+Note - UTC time (-1hr vis-a-vis UK) changes on Mar 25th 2018.
 
 ***
 
