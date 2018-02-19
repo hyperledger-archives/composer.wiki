@@ -138,18 +138,20 @@ If it's not installed then you can issue this command from a terminal to install
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-Once you have brew installed, you can install the pre-requesite software required to build SoftHSM by issuing the following commands
+Once you have brew installed, you can install the pre-requisite software required to build SoftHSM by issuing the following commands
 ```
 brew install automake
 brew install libtool
 brew install openssl
+brew install gnu-tar
 ```
 
 Now you need to download the SoftHSM source code using
 ```
 mkdir ~/HSM && cd ~/HSM
 curl -OL https://github.com/opendnssec/SoftHSMv2/archive/2.0.0.tar.gz
-tar zxvf 2.0.0.tar.gz 
+gtar zxvf 2.0.0.tar.gz 
+cd SoftHSMv2-2.0.0
 ```
 
 Now you can follow the instructions in the [SoftHSM Project](https://github.com/opendnssec/SoftHSMv2/tree/master) to build/install SoftHSM.  I'll put them here for convenience and because they're slightly different in the Travis build script for Composer.
