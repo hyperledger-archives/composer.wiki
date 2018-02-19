@@ -141,4 +141,80 @@ If it's not installed then you can issue this command from a terminal to install
 Once you have brew installed, you can install the pre-requesite software required to build SoftHSM by issuing the following commands
 ```
 brew install automake
+brew install libtool
+brew install openssl
 ```
+
+Now you need to download the SoftHSM source code using
+```
+mkdir ~/HSM && cd ~/HSM
+curl -OL https://github.com/opendnssec/SoftHSMv2/archive/2.0.0.tar.gz
+tar zxvf 2.0.0.tar.gz 
+```
+
+Now you can follow the instructions in the [SoftHSM Project](https://github.com/opendnssec/SoftHSMv2/tree/master) to build/install SoftHSM.  I'll put them here for convenience and because they're slightly different in the Travis build script for Composer.
+
+First run:
+```
+sh ./autogen.sh
+```
+You should see some output like this:
+```
+glibtoolize: putting auxiliary files in '.'.
+glibtoolize: copying file './ltmain.sh'
+glibtoolize: putting macros in AC_CONFIG_MACRO_DIRS, 'm4'.
+glibtoolize: copying file 'm4/libtool.m4'
+glibtoolize: copying file 'm4/ltoptions.m4'
+glibtoolize: copying file 'm4/ltsugar.m4'
+glibtoolize: copying file 'm4/ltversion.m4'
+glibtoolize: copying file 'm4/lt~obsolete.m4'
+configure.ac:45: installing './compile'
+configure.ac:182: installing './config.guess'
+configure.ac:182: installing './config.sub'
+configure.ac:37: installing './install-sh'
+configure.ac:37: installing './missing'
+src/bin/dump/Makefile.am: installing './depcomp'
+parallel-tests: installing './test-driver'
+```
+
+If you have problems at this stage then make sure you have the Xcode command line tools installed. There are plenty of blog posts out there about this but you can usually just issue `sudo xcode-select --install` to install them.  
+If you're still having problems, sometimes a `sudo xcode-select --reset` can fix things up nicely.
+
+
+Next run this:
+```
+./configure --disable-non-paged-memory --disable-gost
+```
+
+You should get a lot more output at this stage but no errors.  
+Now you can compile the code using 
+```
+make
+```
+This will again produce a lot of output but again, no errors.
+Once made, you can now install the libraries using 
+```
+sudo make install
+```
+Again, no errors should result from this.
+
+Once this has been completed, you should have a new command available to you:
+```
+/usr/local/bin/softhsm2-util
+```
+
+The default location of the config file is 
+
+You can now use this to initialize a new slot in SoftHSM with a PIN with the following commands.
+
+```
+sudo mkdir -p /var/lib/softhsm/tokens
+sudo chmod 777 /var/lib/softhsm/tokens
+softhsm2-util --init-token --slot 0 --label "ForComposer" --so-pin 1234 --pin 98765432
+```
+
+You should see the following message indicating your success!
+```
+The token has been initialized.
+```
+
