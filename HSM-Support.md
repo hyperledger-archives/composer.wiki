@@ -126,3 +126,19 @@ sudo chmod 777 /var/lib/softhsm/tokens
 softhsm2-util --init-token --slot 0 --label "ForComposer" --so-pin 1234 --pin 98765432
 ```
 the library can be found at `/usr/local/lib/softhsm/libsofthsm2.so` and this is the library you need to supply for the HSM library property or specify it in an environment variable and reference that environment variable in the connection profile as per the documentation.
+
+# For Mac Users
+To install locally on Mac, users will basically need to download and build the source code for SoftHSM.  There are some tools that you will need to achieve this and the best way to manage the installation and confiuration of all this is to use the [Homebrew](https://brew.sh/) package manager for MacOS
+
+To check if you already have Homebrew, open a Terminal session and issue the command `brew --version`
+
+If it's not installed then you can issue this command from a terminal to install it
+
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Once you have brew installed, you can install the pre-requesite software required to build SoftHSM by issuing the following commands
+```
+brew install automake
+```
