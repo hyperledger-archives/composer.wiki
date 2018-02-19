@@ -220,3 +220,12 @@ You should see the following message indicating your success!
 The token has been initialized.
 ```
 
+If you are developing code or are just interested to run the HSM code against the SoftHSM that you just spent a lot of time getting going, then you can run the composer CLI integration tests to verify that the HSM library has been correctly built/installed.  To do this:
+
+```
+cd {CLONED_REPO_ROOT}/packages/composer-tests-integration
+export INTEST=hlfv1
+./scripts/run-integration-tests.sh
+```
+Once again, you should see no failures and you will be able to view the output of the tests that are tagged `@hsm`.
+
