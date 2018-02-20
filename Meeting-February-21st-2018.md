@@ -23,7 +23,7 @@ Note: **If you are using 0.17.0 –> 0.17.2**
            * do a ‘teardown’ of ‘old’ 1.1-preview docker containers (tools directory)
            * this is because 0.17.3 onwards will NOT work with v1.1-preview  (Fabric) docker containers
 
-**Upcoming Releases: **
+### Upcoming Releases: 
 
 * Release 0.16.5 – will advise when this release is published
 * Release 0.17.6 - ‘next’ release for 0.17.x stream is 0.17.6 (due Thurs):  As always, latest release info/content will be here – https://github.com/hyperledger/composer/releases/ 
