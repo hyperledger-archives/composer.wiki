@@ -12,10 +12,10 @@ This week we will cover:
 - Multi-Org on separate machines - Demo and Tips for configuring Fabric  (Rob T)
 - New tutorials - OAUTH2 (Google) and ACL tutorials (Paul)
 
-Current Release Info: 
-Release 0.16.4 = Composer release for ‘projects’  – use with Fabric v1.0.x ie for current projects, PoCs or pilots
-Release 0.17.5  = Composer ‘next’ – use this to try out new Fabric v1.1 ‘alpha’ (‘fabric.next’) features
-To use the native NodeJS Transaction Processor support in Composer
+### Current Release Info: 
+
+* Release 0.16.4 = Composer release for ‘projects’  – use with Fabric v1.0.x ie for current projects, PoCs or pilots
+* Release 0.17.5  = Composer ‘next’ – use this to try out new Fabric v1.1 ‘alpha’ (‘fabric.next’) features - to use the native NodeJS Transaction Processor support in Composer
 
 Note: **If you are using 0.17.0 –> 0.17.2** 
 
