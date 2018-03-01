@@ -1,4 +1,4 @@
-Meeting to be held at 5pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 15th February 2018. This weekly meeting is scheduled to be (up to) 1 hour long - it will likely finish earlier.
+Meeting to be held at 5pm UTC (5pm UK, 12pm ET, 9am PT) this Thursday 1st March 2018. This weekly meeting is scheduled to be (up to) 1 hour long - it will likely finish earlier.
 
 This week we will cover:
 
