@@ -16,12 +16,12 @@ This week we will cover:
 
 ### Current Release Info: 
 
-* Release 0.16.5 = Composer release for ‘projects’  – use with Fabric v1.0.x Docker image ie for current projects, PoCs or pilots
-* Release 0.18.0  = Composer ‘next’ – use this to try out new Fabric v1.1 ‘RC1’ Docker images - to use:
+* Release 0.16.5 = Composer 'latest' - release for current ‘projects’  – use with Fabric v1.0.x Docker image ie for projects, PoCs or pilots
+* Release 0.18.0  = Composer ‘next’ – use this to try out new Fabric v1.1 ‘RC1’ Docker images - to avail of:
 
     -> Native Node.JS Chaincode support in Composer  
     -> Ability to call native Fabric APIs from  – Fabric APIs and existing chaincode functions: https://hyperledger.github.io/composer/next/reference/js_scripts.html
-   -> Support for Cloud-base Wallet storage: https://hyperledger.github.io/composer/next/business-network/cloud-wallets 
+   -> Support for Cloud-base Wallet storage: https://hyperledger.github.io/composer/next/business-network/cloud-wallets which is brand new to Composer release 0.18.0 !
 
 ### Upcoming Releases: 
 
