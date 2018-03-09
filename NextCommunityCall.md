@@ -1,10 +1,10 @@
 # Next Community Call & Agenda:
 
-[March 15th- Agenda](https://github.com/hyperledger/composer/wiki/Meeting-15th-March-2018)
+[March 15th- Agenda](https://github.com/hyperledger/composer/wiki/Meeting-March-15th-2018)
 
-Contact: Paul Mahoney
+Contact: Paul O'Mahoney
 
-[Download Calendar invites](https://calendar.google.com/calendar/embed?src=linuxfoundation.org_nf9u64g9k9rvd9f8vp4vur23b0%40group.calendar.google.com&ctz=UTC)   
+**Download Calendar invites**
 
 Pick the schedule** you require: 
 <br>
