@@ -6,3 +6,4 @@ This serves as a landing page for other pages that provide information on how Hy
 - [[HSM Support|HSM Support]]
 - [[HLFV1 runtime bridge|HLFV1 runtime bridge]]
 - [[Composer Angular Generator|Composer Angular Generator]]
+- [[Composer Playground| Composer-Playground]]
