@@ -9,6 +9,8 @@ This week we will cover:
 - Developing multi-user applications using Composer Rest server - Caroline 
     https://medium.com/@CazChurchUk/developing-multi-user-application-using-the-hyperledger-composer-rest-server-b3b88e857ccc
 
+- BNA Documentation tool - Matthew
+
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
 
