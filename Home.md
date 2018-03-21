@@ -11,7 +11,7 @@ The current release info for Hyperledger Composer is summarised below - more inf
 | v0.16.x | **0.16.6**  ('latest') | [**latest**](https://github.com/hyperledger/composer/releases/tag/v0.16.6)  | [**0.16.x branch**](https://github.com/hyperledger/composer/tree/v0.16.x) |[**here**](https://hyperledger.github.io/composer/latest) |  Fabric 1.0.5 
 | v0.18.x | **0.18.2**  ('next') | [**next**](https://github.com/hyperledger/composer/releases/tag/v0.18.2)  | [**0.18.x branch**](https://github.com/hyperledger/composer) |[**here**](https://hyperledger.github.io/composer/next/)  | Fabric 1.1 GA only 
 
-Note: v0.17.5 - v0.17.6 (older 'next' releases) require Fabric 1.1-alpha Fabric Images (not rc-1)
+Running with v0.17.x of Composer? (older 'next' releases) - please uninstall and install v0.18.2 with Fabric v1.1 GA
 
 
 
