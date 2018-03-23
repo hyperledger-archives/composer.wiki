@@ -21,10 +21,9 @@ We have a weekly community call (see next agenda top right) meeting where we dis
 
 ** The Community calls run on an alternating call schedule (each week). We are running the calls on an alternating schedule as we would like to ensure that everyone gets a chance to participate - regardless of their timezone 😄 
 
-Week (schedule A) meetings are held on Thursdays at 5pm UTC (5pm UK, 12pm ET, 9am PT). 
-Week (schedule B) meetings are held on Wednesdays at 10am UTC (10am UK, 2:30pm IST, 5pm CST). 
+Week (schedule A) meetings are held on Thursdays at 4pm UTC (5pm UK, 12pm ET, 9am PT). 
+Week (schedule B) meetings are held on Wednesdays at 9am UTC (10am UK, 2:30pm IST, 5pm CST). 
 
-Note - UTC time (-1hr vis-a-vis UK) changes Mar 25th 2018.
 
 For past Community call agenda/notes: Click 'Pages' twisty above or check 'More' in that link for further history.
 For past Community Recordings: Click [here](https://github.com/hyperledger/composer/wiki/Community-Call-Recordings-\(archive\))
