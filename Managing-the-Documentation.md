@@ -39,4 +39,24 @@ Each of the config files is used by specific tasks in the package.json and once 
 
 ## How to Manually Create some new docs for a given release
 
-This is possible because we don't have the same PR process requirement for the `gh-pages` branch as we do for the main codebase. To add some context as to why this how-to section exists, the requirement arose to preserve the documentation for the v0.16.x version (tagged as being `latest`) 
+To add some context as to why this how-to section exists, the requirement arose to preserve the documentation for the v0.16.x version (tagged as being `latest`). This was mainly due to some people asking for continued help on pre-GA versions of fabric. 
+
+This is possible because we don't have the same PR process requirement for the `gh-pages` branch as we do for the main codebase and any contributor can push changes to this branch.
+
+### The Process
+
+It's mainly an exercise in file manipulation with some pushing and pulling of Git repos for good measure.
+
+1. Clone the main composer repo with your favourite GitHub client and checkout/switch to the branch whose docs you want to publish (e.g. `v0.16`)
+2. Edit the file `<PROJECT_ROOT>/packages/composer-website/jekylldocs/_unstable.yml` to set the baseurl property to have the identifier that you want to be used in the docs e.g. `baseurl: "/composer/v0.16"`
+3. Go back to the `<PROJECT_ROOT>/packages/composer-website` directory
+4. You'll need to have ruby installed and the ability to modify the gems on your local machine (this often means becoming root when you run the next command) `sudo npm run jekyllserve`
+
+This will cause the relevant ruby gems to be downloaded to your local machine and then the docs will be built from the `<PROJECT_ROOT>/packages/composer-website/jekylldocs` directory and placed into a `<PROJECT_ROOT>/packages/composer-website/jekylldocs/_site` directory.
+It also spins up a server running on localhost which you can browse to check that everything looks hunky-dory.
+
+5. Now, we want to save this content so that we can push it up into the gh-pages branch shortly so change directory into the `<PROJECT_ROOT>/packages/composer-website/jekylldocs/_site` directory and run `tar -zcvf /tmp/site.tgz .`
+This creates a zipped tar archive in your `/tmp` directory of the content.
+
+6. Checkout a local branch from the `gh-pages` branch
+Create a new directory to contain the content of the release that you want to preserve (e.g. `v0.16`)
