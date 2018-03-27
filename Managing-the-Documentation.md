@@ -4,7 +4,7 @@ This is a short guide about the Composer documentation and includes some hints a
 
 ## Where is it?
 
-The documentation (docs!) live in a branch called gh_pages under the main Composer project [here](https://github.com/hyperledger/composer/tree/gh-pages)
+The live documentation files (docs!) live in a branch called gh_pages under the main Composer project [here](https://github.com/hyperledger/composer/tree/gh-pages)
 
 What you will see under that directory is:
 * The current documentation that you will find at [https://hyperledger.github.io/composer/](https://hyperledger.github.io/composer/)
@@ -15,4 +15,13 @@ What you will see under that directory is:
 4. [next-unstable pre-release docs](https://hyperledger.github.io/composer/next-unstable/) ie. next level of code to be released ie. pre-release docs for next release in the `next-unstable` directory
 5. [v0.16 kept for compatability with fabric 1.0](https://hyperledger.github.io/composer/v0.16/) ie. kept for compatability with fabric 1.0 in the `v0.16` subdirectory
 
+## How is the documentation produced?
+The sources for the Composer docs live in the [composer-website](https://github.com/hyperledger/composer/tree/master/packages/composer-website) module in the main composer project under the `jekylldocs` subdirectory. 
+How the live docs are produced is controlled by Travis builds. The confguration and code for this lives in the [.travis subdirectory](https://github.com/hyperledger/composer/tree/master/.travis) of the Composer project.
+In there is a `base.sh` Bash script which sets up `BUILD_FOCUS` and `BUILD_RELEASE` environment variables for the rest of the build.  These environment variables are used to control:
+* How the docs are built and where they are pushed to
+* Where NPM modules from the build are pushed to
+* How the docker images are built and tagged and where they are pushed to
+* Where the updated Playground apps are pushed to in IBM Cloud (bluemix).
+* Bumping the version number
 
