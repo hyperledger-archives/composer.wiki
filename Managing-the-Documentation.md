@@ -35,3 +35,8 @@ These are the configuration files that are used by the jekyll builder when the p
 
 Again, you'll notice that there's a config file for each of the maintained documentation releases. 
 
+Each of the config files is used by specific tasks in the package.json and once the build has worked out what it's building (ie. latest, next-unstable...) the relevant task is invoked. Simples!
+
+## How to Manually Create some new docs for a given release
+
+This is possible because we don't have the same PR process requirement for the `gh-pages` branch as we do for the main codebase. To add some context as to why this how-to section exists, the requirement arose to preserve the documentation for the v0.16.x version (tagged as being `latest`) 
