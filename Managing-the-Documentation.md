@@ -25,3 +25,8 @@ In there is a `base.sh` Bash script which sets up `BUILD_FOCUS` and `BUILD_RELEA
 * Where the updated Playground apps are pushed to in IBM Cloud (bluemix).
 * Bumping the version number
 
+When a Travis PR build is run it is configured with certain [environment variables](https://docs.travis-ci.com/user/environment-variables/) some of which come from Git ie. Branch/Tag name etc. 
+
+When the `deploy_docs.sh` script is is run, it uses a preconfigured Git user to copy the sources for the docs straight out of the directory in which the build has just run, across into the relevant subdirectory of the `gh-pages` branch in the main Composer project. 
+
+
