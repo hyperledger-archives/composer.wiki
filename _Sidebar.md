@@ -13,3 +13,5 @@
 [Education](https://github.com/hyperledger/composer/wiki/Composer-Education)
 
 [Release Process](https://github.com/hyperledger/composer/wiki/The-Release-Process)
+
+[Documentation] (https://github.com/hyperledger/composer/wiki/Managing-the-Documentation)
