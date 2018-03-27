@@ -15,8 +15,16 @@ What you will see under that directory is:
 4. [next-unstable pre-release docs](https://hyperledger.github.io/composer/next-unstable/) ie. next level of code to be released ie. pre-release docs for next release in the `next-unstable` directory
 5. [v0.16 kept for compatability with fabric 1.0](https://hyperledger.github.io/composer/v0.16/) ie. kept for compatability with fabric 1.0 in the `v0.16` subdirectory
 
-## How is the documentation produced?
-The sources for the Composer docs live in the [composer-website](https://github.com/hyperledger/composer/tree/master/packages/composer-website) module in the main composer project under the `jekylldocs` subdirectory. 
+## How do I edit the docs?
+So you want to fix a bug or make some changes to the existing documentation to make them better?
+Well, the sources for the Composer docs live in the [composer-website](https://github.com/hyperledger/composer/tree/master/packages/composer-website) module in the main composer project under the `jekylldocs` subdirectory.  
+So you'll simply need to follow the usual Composer development process. 
+1. Create/Checkout a local branch based on the remote branch you want to change, that will contain your changes.
+2. Make your desired changes to the files in the `<PROJECT_ROOT>/packages/composer-website/jekylldocs` subdirectory. 
+3. Commit the changes into your branch 
+4. Create a Pull Request to merge your changes back into the main Composer project.  
+
+## How is the documentation produced? 
 How the live docs are produced is controlled by Travis builds. The confguration and code for this lives in the [.travis subdirectory](https://github.com/hyperledger/composer/tree/master/.travis) of the Composer project.
 In there is a `base.sh` Bash script which sets up `BUILD_FOCUS` and `BUILD_RELEASE` environment variables for the rest of the build.  These environment variables are used to control:
 * How the docs are built and where they are pushed to
