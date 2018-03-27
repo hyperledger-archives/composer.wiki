@@ -48,15 +48,31 @@ This is possible because we don't have the same PR process requirement for the `
 It's mainly an exercise in file manipulation with some pushing and pulling of Git repos for good measure.
 
 1. Clone the main composer repo with your favourite GitHub client and checkout/switch to the branch whose docs you want to publish (e.g. `v0.16`)
+
 2. Edit the file `<PROJECT_ROOT>/packages/composer-website/jekylldocs/_unstable.yml` to set the baseurl property to have the identifier that you want to be used in the docs e.g. `baseurl: "/composer/v0.16"`
+
 3. Go back to the `<PROJECT_ROOT>/packages/composer-website` directory
+
 4. You'll need to have ruby installed and the ability to modify the gems on your local machine (this often means becoming root when you run the next command) `sudo npm run jekyllserve`
 
 This will cause the relevant ruby gems to be downloaded to your local machine and then the docs will be built from the `<PROJECT_ROOT>/packages/composer-website/jekylldocs` directory and placed into a `<PROJECT_ROOT>/packages/composer-website/jekylldocs/_site` directory.
+
 It also spins up a server running on localhost which you can browse to check that everything looks hunky-dory.
 
 5. Now, we want to save this content so that we can push it up into the gh-pages branch shortly so change directory into the `<PROJECT_ROOT>/packages/composer-website/jekylldocs/_site` directory and run `tar -zcvf /tmp/site.tgz .`
 This creates a zipped tar archive in your `/tmp` directory of the content.
 
-6. Checkout a local branch from the `gh-pages` branch
-Create a new directory to contain the content of the release that you want to preserve (e.g. `v0.16`)
+6. Checkout a local branch from the `gh-pages` branch of the Composer GitHub repo.  Note that you may want to do this in a separate working directory from a new clone since the branches are very different.
+
+7. In your checked out branch, create a new directory to contain the content of the release that you want to preserve (e.g. `mkdir <PROJECT_ROOT/v0.16`)
+
+8. Go into the directory and copy the archived site file into it `cd <PROJECT_ROOT/v0.16>` followed by `cp /tmp/site.tgz .`
+
+9. Unzip the archive `tar -xvf site.tgz`
+
+10. Remove the archive `rm site.tgz`
+
+11. Push the updated local branch to the remote `gh-pages` branch using your favourite Git client (which is obviously Tower!).
+
+In a matter of seconds/minutes you can then navigate to your newly created documentation at `https://hyperledger.github.io/composer/v0.16/` and the links between the pages should work.
+
