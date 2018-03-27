@@ -29,4 +29,9 @@ When a Travis PR build is run it is configured with certain [environment variabl
 
 When the `deploy_docs.sh` script is is run, it uses a preconfigured Git user to copy the sources for the docs straight out of the directory in which the build has just run, across into the relevant subdirectory of the `gh-pages` branch in the main Composer project. 
 
+## How do the links work?
+In the [jekylldocs](https://github.com/hyperledger/composer/tree/master/packages/composer-website/jekylldocs) subdirectory of the `composer-website` project, you'll see a whole bunch of files called _SOMETHING.yml
+These are the configuration files that are used by the jekyll builder when the project is built using the tasks defined in the [package.json](https://github.com/hyperledger/composer/blob/master/packages/composer-website/package.json) file.
+
+Again, you'll notice that there's a config file for each of the maintained documentation releases. 
 
