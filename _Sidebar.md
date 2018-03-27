@@ -14,4 +14,4 @@
 
 [Release Process](https://github.com/hyperledger/composer/wiki/The-Release-Process)
 
-[Documentation] (https://github.com/hyperledger/composer/wiki/Managing-the-Documentation)
+[Documentation](https://github.com/hyperledger/composer/wiki/Managing-the-Documentation)
