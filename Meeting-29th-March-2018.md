@@ -12,7 +12,7 @@ TBA
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
 
-- Release: Relase v0.19.0 this on Monday - Latest Release info [here](https://github.com/hyperledger/composer/releases) - click on Tags for more info. We will post an announcement on Rocketchat and Twitter
+- Release: Release v0.19.0 yesterday - Latest Release info [here](https://github.com/hyperledger/composer/releases) - click on Tags for more info. We will post an announcement on Rocketchat and Twitter
 
 ***
 
