@@ -6,8 +6,6 @@ This week we will cover:
 
 This week we will cover:
 
-TBA
-
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
