@@ -1,4 +1,4 @@
-Meeting to be held at 10am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/j/961428987
+Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/j/961428987
 
 This week we will cover:
 
@@ -8,7 +8,7 @@ This week we will cover:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-    * Composer Improvement Plan (CIP 3838) – Expose underlying Fabric client API to Composer client APIs -> https://github.com/hyperledger/composer/issues/3838 -> Paul
+    * Composer Improvement Plans (CIP 3838) – Expose underlying Fabric client API to Composer client APIs -> https://github.com/hyperledger/composer/issues/3838 -> Paul
 
     *	All Composer Improvement Plans can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal 
 
