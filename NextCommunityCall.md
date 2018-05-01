@@ -1,8 +1,8 @@
 # Next Community Call & Agenda:
 
-[Apr 4th - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-29th-March-2018)
+[May 2nd  - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-2nd-May-2018)
 
-Contact: Rob Thatcher (@rthatcher on Rocketchat)
+Contact: Paul O'Mahoney (@mahoney1 on Rocketchat)
 
 **Download Calendar invites**
 
