@@ -3,7 +3,7 @@ This page is used to track communications, meetings, and events for the Hyperled
 
 ## How we communicate
 
-Join the Community Call (weekly, but on alternate Wednesdays and Thursdays see below**) -> Join via Zoom Conferencing https://zoom.us/j/961428987 
+Join the Community Call (weekly, but on alternate Wednesdays and Thursdays see below**) -> Join via Zoom Conferencing  https://zoom.us/my/hyperledger.community
 
 You can speak to us on [RocketChat](https://chat.hyperledger.org). We have two channels, `#composer` for user discussion, and `#composer-dev` for development discussion
 
