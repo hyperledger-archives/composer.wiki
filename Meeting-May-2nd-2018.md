@@ -1,4 +1,4 @@
-Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/j/961428987
+Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/my/hyperledger.community
 
 This week we will cover:
 
