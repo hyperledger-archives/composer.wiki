@@ -1,6 +1,6 @@
 # Next Community Call & Agenda:
 
-[May 2nd  - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-May-2nd-2018)
+[May 10th  - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-May-10th-2018)
 
 Contact: Paul O'Mahoney (@mahoney1 on Rocketchat)
 
