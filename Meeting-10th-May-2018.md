@@ -1,4 +1,4 @@
-Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/my/hyperledger.community
+Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/my/hyperledger.community
 
 This week we will cover:
 
@@ -14,12 +14,11 @@ This week we will cover:
 
 ### Current Release Info: 
 
-* Release 0.19.4 = Composer 'latest' - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. Latest additions are for Angular Generator and for grpc version management in Composer.
-
+* Release 0.19.4 = Composer 'latest' - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. 0.19.5 is due later Thurs or Fri May 11th FYI.
    
 ### Upcoming Releases: 
 
-* Release 0.19.x – will advise when this release is published.
+* Release 0.19.5 – will advise when this release is published.
 
 ***
 
