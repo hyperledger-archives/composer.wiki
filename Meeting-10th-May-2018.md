@@ -9,6 +9,7 @@ This week we will cover:
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
     * Composer Improvement Plans (CIP 3838) – Expose underlying Fabric client API to Composer client APIs -> https://github.com/hyperledger/composer/issues/3838 -> Paul
+     * Interacting data elements of Concept Arrays (ie array of Concepts in an asset...) in your code -> Paul
 
     *	All Composer Improvement Plans can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal 
 
