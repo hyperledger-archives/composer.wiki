@@ -42,7 +42,7 @@ Composer currently has 5 concurrent jobs. Each build requires 8 jobs in total. T
 
 ### Caches
 
-Travis keeps a [cache](https://travis-ci.org/hyperledger/composer/caches) of node_modules between builds. If there are odd node module problems in the build, it is possible that clearing the cache could fix them but **beware** we do not shrinkwrap, so clearing the cache can also cause problems!
+Travis keeps a [cache](https://travis-ci.org/hyperledger/composer/caches) of node_modules between builds. If there are odd node module problems in the build, it is possible that clearing the cache could fix them but **beware** we [do not shrinkwrap](https://github.com/hyperledger/composer/issues/651), so clearing the cache can also cause problems!
 
 ### Personal builds
 
