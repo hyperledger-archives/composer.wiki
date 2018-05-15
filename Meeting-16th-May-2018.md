@@ -8,8 +8,9 @@ This week we will cover:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-    * Dynamic ACLs - using transaction ACLs to protect/marshall against fraudulent invocations
-    * Composer Improvement Plans (CIP 3838) – Expose underlying Fabric client API to Composer client APIs -> https://github.com/hyperledger/composer/issues/3838 -> Paul
+    * ommercial Paper Trading Starter Kit - built using Composer https://github.com/ampretia/commercial-paper-starter-kit -> Matthew
+    * Coding with Arrays in transactions (or as a client app)  -   Paul
+
 
     *	All Composer Improvement Plans can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal 
 
