@@ -8,7 +8,7 @@ This week we will cover:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-    * ommercial Paper Trading Starter Kit - built using Composer https://github.com/ampretia/commercial-paper-starter-kit -> Matthew
+    * Commercial Paper Trading Starter Kit - built using Composer https://github.com/ampretia/commercial-paper-starter-kit -> Matthew
     * Coding with Arrays in transactions (or as a client app)  -   Paul
 
 
