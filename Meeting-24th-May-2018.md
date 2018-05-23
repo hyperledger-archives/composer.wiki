@@ -8,9 +8,11 @@ This week we will cover:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-    * TBA
+    * Letter of Credit Demo (built using Composer) - Erin
+   
+    *  Commercial Paper Trading Starter Kit - built using Composer https://github.com/ampretia/commercial-paper-starter-kit -> Matthew
 
-    * All Composer Improvement Plans can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal 
+    * All Composer Improvement Plans (CIPs) can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal 
 
 ### Current Release Info: 
 
