@@ -17,7 +17,7 @@ Agenda:
 
 Current Release Info:
 
-    Release 0.19.5 = Composer 'latest' - release for current ‘projects’ – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. See release notes for latest info on fixes etc in this release.
+    Release 0.19.6 = Composer 'latest' - release for current ‘projects’ – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. See release notes for latest info on fixes etc in this release.
 
 Upcoming Releases:
 
