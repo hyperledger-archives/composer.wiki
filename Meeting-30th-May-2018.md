@@ -1,18 +1,19 @@
 Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/my/hyperledger.community
 
 This week we will cover:
-Agenda (being finalised):
 
-This week we will cover:
+Agenda:
+
+- Letter of Credit Demo (written with Composer) - Erin Hughes
+
+
 
     As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-        Letter of Credit Example ?
-
-        Commercial Paper Trading Starter Kit - built using Composer https://github.com/ampretia/commercial-paper-starter-kit -> Matthew
+     
 
 
-        All Composer Improvement Plans can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal
+    All Composer Improvement Plans can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal
 
 Current Release Info:
 
