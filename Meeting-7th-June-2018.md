@@ -8,19 +8,19 @@ This week we will cover:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-    * CIP 4094  https://github.com/hyperledger/composer/issues/4094 - Simon S
+    * CIP 4094   https://github.com/hyperledger/composer/issues/4094 - Simon S
    
-    * TBA
+    * CIP 4099  https://github.com/hyperledger/composer/issues/4099 - Bhargav Perepa
 
     * All Composer Improvement Plans (CIPs) can be viewed at: https://github.com/hyperledger/composer/labels/improvement%20proposal 
 
 ### Current Release Info: 
 
-* Release 0.19.5 = Composer 'latest' - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. 
+* Release 0.19.8 = Composer 'latest' - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. 
    
 ### Upcoming Releases: 
 
-* Release 0.19.6 – will advise when this release is published.
+* Release 0.19.x – will advise when the next release is published.
 
 ***
 
