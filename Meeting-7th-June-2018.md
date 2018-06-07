@@ -7,7 +7,7 @@ This week we will cover:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-    * CIP 4094   https://github.com/hyperledger/composer/issues/4094 - Simon S
+    * CIP 4094   https://github.com/hyperledger/composer/issues/4094 - Paul O
    
     * CIP 4099  https://github.com/hyperledger/composer/issues/4099 - Bhargav Perepa
 
