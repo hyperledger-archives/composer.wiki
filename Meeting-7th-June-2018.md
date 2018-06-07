@@ -1,6 +1,5 @@
 Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is scheduled to be 30-60 minutes long, although it may end earlier. Zoom https://zoom.us/my/hyperledger.community
 
-This week we will cover:
 
 ### Agenda:
 
