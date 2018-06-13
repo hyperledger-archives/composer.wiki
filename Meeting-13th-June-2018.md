@@ -6,9 +6,11 @@ Agenda:
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
 
-    * CIP 4094  Use Yo Generator to generate customisable REST server https://github.com/hyperledger/composer/issues/4094 - Paul O
+    * CIP 4094  Use Yo Generator to generate customisable REST server https://github.com/hyperledger/composer/issues/4094 - Paul
    
-    * CIP 4099  Support for RHEL platform prereqs install https://github.com/hyperledger/composer/issues/4099 - Paul O'
+    * CIP 4099  Support for RHEL platform prereqs install https://github.com/hyperledger/composer/issues/4099 - Paul
+    
+    * Adding a 3rd Organization to Multi-Org - planned tutorial - Paul
 
     * All Composer Improvement Plans (CIPs) can be viewed at: 
 
