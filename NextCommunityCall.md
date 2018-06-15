@@ -1,6 +1,6 @@
 # Next Community Call & Agenda:  
 
-[June 13th 9am UTC - (Thursday)   - Agenda](https://github.com/hyperledger/composer/wiki/Meeting-13th-June-2018)
+[June 21st 4pm UTC - (Thursday)   - Agenda tba](https://github.com/hyperledger/composer/wiki/Meeting-21st-June-2018)
 
 Contact: Paul O'Mahoney (@mahoney1 on Rocketchat)
 
