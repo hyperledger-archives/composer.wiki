@@ -1,12 +1,13 @@
 Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is scheduled to be 30 mins - 1 hour long, although it may end earlier. Zoom https://zoom.us/my/hyperledger.community
 
+* As always, latest release info for Hyperledger Composer releases are here: https://github.com/hyperledger/composer/releases/
+
 This week we will cover:
 
-Agenda:
+**Agenda:**
 
-* As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
-
-    
+    * New Tutorial: Add a 3rd Org to Multi-Org tutorial  - Paul O -> https://github.com/mahoney1/composer/blob/master/packages/composer-website/jekylldocs/tutorials/extend_multi_org_3_orgs.md
+   
     * All Composer Improvement Plans (CIPs) can be viewed at: 
 
        https://github.com/hyperledger/composer/labels/improvement%20proposal 
