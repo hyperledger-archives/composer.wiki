@@ -4,15 +4,13 @@ Meeting to be held at 9am UTC (10am UK, 2:30pm IST, 5pm CST). The meeting is sch
 
 This week we will cover:
 
-**Agenda:**
+*Agenda*:
 
     * New Tutorial: Add a 3rd Org to Multi-Org tutorial  - Paul O -> https://github.com/mahoney1/composer/blob/master/packages/composer-website/jekylldocs/tutorials/extend_multi_org_3_orgs.md
    
     * All Composer Improvement Plans (CIPs) can be viewed at: 
 
        https://github.com/hyperledger/composer/labels/improvement%20proposal 
-
-
 
 
     Current Release Info:
