@@ -5,11 +5,11 @@ Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is schedule
 
 This week we will cover:
 
-     * Ability to return data to client Apps from Transaction Processor Functions added in 0.19.12 https://github.com/hyperledger/composer/issues/4165
+* Ability to return data to client Apps from Transaction Processor Functions added in 0.19.12 https://github.com/hyperledger/composer/issues/4165
 
-     * New 'Query' (or read-only) Transaction Processor Functions - yielding server (chaincode) side results processing. https://github.com/hyperledger/composer/issues/4224
+* New 'Query' (or read-only) Transaction Processor Functions - yielding server (chaincode) side results processing. https://github.com/hyperledger/composer/issues/4224
 
-    * All Composer Improvement Plans (CIPs) can be viewed at: 
+* All Composer Improvement Plans (CIPs) can be viewed at: 
       https://github.com/hyperledger/composer/labels/improvement%20proposal 
 
 * As always, latest release info will be here: https://github.com/hyperledger/composer/releases/
