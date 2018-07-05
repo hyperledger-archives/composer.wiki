@@ -5,7 +5,9 @@ Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is schedule
 
 This week we will cover:
 
-     * TBA
+     * Ability to return data to client Apps from Transaction Processor Functions added in 0.19.12 https://github.com/hyperledger/composer/issues/4165
+
+     * New 'Query' (or read-only) Transaction Processor Functions - yielding server (chaincode) side results processing. https://github.com/hyperledger/composer/issues/4224
 
     * All Composer Improvement Plans (CIPs) can be viewed at: 
       https://github.com/hyperledger/composer/labels/improvement%20proposal 
@@ -14,7 +16,7 @@ This week we will cover:
 
 ### Current Release Info: 
 
-* Release 0.19.11 = Composer 'latest' - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. 
+* Release 0.19.12 = Composer 'latest' (Jul 5) - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. 
    
 ### Upcoming Releases: 
 
