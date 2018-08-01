@@ -3,10 +3,10 @@ Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is schedule
 
 ### Agenda:
 
-This week we will cover:
+This week we will cover (3 demos):
 
-*  Adding Transaction Forms to Angular generated skeleton App  - Paul (shout-out to Yashwanth Madaka @@yashwanthmadaka24 for this one) https://github.com/hyperledger/composer/issues/3136
-* REST server support:  return (@returns) data to a REST endpoint transaction call, like Node JS client - Paul
+*  Adding Transaction Forms to Angular generated skeleton App  - Paul (shout-out to Yashwanth Madaka @yashwanthmadaka24 for this one) https://github.com/hyperledger/composer/issues/3136
+* REST APIs:  return (@returns) data from transaction to a client, like Node JS client - Paul  (shout-out to Nicola Paoli  Blockchain Developer @ AID:Tech for this enhancement) https://github.com/hyperledger/composer/issues/4245
 * Storing schemaless data to your business network - Paul
 
 * All Composer Improvement Plans (CIPs) can be viewed at: 
