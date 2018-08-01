@@ -8,8 +8,6 @@ This week we will cover:
 *  Adding Transaction Forms to Angular generated skeleton App  - Paul (shout-out to Yashwanth Madaka @@yashwanthmadaka24 for this one) https://github.com/hyperledger/composer/issues/3136
 * REST server support:  return (@returns) data to a REST endpoint transaction call, like Node JS client - Paul
 * Storing schemaless data to your business network - Paul
-* 
-
 
 * All Composer Improvement Plans (CIPs) can be viewed at: 
       https://github.com/hyperledger/composer/labels/improvement%20proposal 
