@@ -5,7 +5,10 @@ Meeting to be held at 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is schedule
 
 This week we will cover:
 
-*  tbd
+*  Adding Transaction Forms to Angular generated skeleton App  - Paul (shout-out to Yashwanth Madaka @@yashwanthmadaka24 for this one) https://github.com/hyperledger/composer/issues/3136
+* REST server support:  return (@returns) data to a REST endpoint transaction call, like Node JS client - Paul
+* Storing schemaless data to your business network - Paul
+* 
 
 
 * All Composer Improvement Plans (CIPs) can be viewed at: 
@@ -15,7 +18,8 @@ This week we will cover:
 
 ### Current Release Info: 
 
-* Release 0.19.12 = Composer 'latest'  - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots. 
+* Release 0.19.12 = Composer 'latest'  - release for current ‘projects’  – use with Fabric v1.1 GA Docker images ie use for projects, PoCs or pilots.
+* We're planning a next release of 0.19.13 to include REST Transaction TP returns and Angular fix (Transaction Invoke enable) 
    
 ### Upcoming Releases: 
 
