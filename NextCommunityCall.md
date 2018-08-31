@@ -1,6 +1,6 @@
 # Next Community Call & Agenda:  https://zoom.us/my/hyperledger.community
 
-### IMPORTANT: Aug 31st 2018: a recent Community announcement (from IBM, a main contributor) concerning Hyperledger Composer has been posted here. If you're interested in getting involved with maintaining/enhancing Hyperledger Composer, or contributing in general, please post on either:
+### IMPORTANT: Aug 31st 2018: a recent Community announcement (from IBM, a main contributor) concerning Hyperledger Composer has been posted [here](https://lists.hyperledger.org/g/composer/message/125). If you're interested in getting involved with maintaining/enhancing Hyperledger Composer, or contributing in general, please post on either:
 
 Contact: Paul O'Mahoney (@mahoney1 or @rthatcher on Rocketchat)
 
