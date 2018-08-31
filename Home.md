@@ -5,11 +5,11 @@ Check out the sidebar on the right for links to specific topics.
 
 ### IMPORTANT: Aug 31st 2018: a recent Community announcement (from IBM, a main contributor) concerning Hyperledger Composer has been posted [here](https://lists.hyperledger.org/g/composer/message/125). If you're interested in getting involved with maintaining/enhancing Hyperledger Composer, or contributing in general, please post on either:
 
-Rocketchat channel: #composer https://chat.hyperledger.org/channel/composer or #composer-contributors https://chat.hyperledger.org/channel/composer-contributors
+**Rocketchat channel:** #composer https://chat.hyperledger.org/channel/composer or #composer-contributors https://chat.hyperledger.org/channel/composer-contributors
 
-Or email:  Tracy Kuhrt on tkuhrt@hyperledger.org. See the '['Next Community Call' ](https://github.com/hyperledger/composer/wiki/NextCommunityCall)' link for the next proposed Composer community call.
+**Email:**  Tracy Kuhrt on tkuhrt@hyperledger.org. See the '['Next Community Call' ](https://github.com/hyperledger/composer/wiki/NextCommunityCall)' link for the next proposed Composer community call.
 
-The current release info for Hyperledger Composer is summarised below - more info on content, fixes etc can be found on the Release page [**here**](https://github.com/hyperledger/composer/releases):
+The current release info regarding Hyperledger Composer (and Fabric compatibility) is summarised below - more info on content, fixes etc can be found on the Release page [**here**](https://github.com/hyperledger/composer/releases):
 
 
 | Release Stream | Current Version | Release Notes  | Github | Docs Site | Fabric Image Version
