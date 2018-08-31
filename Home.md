@@ -7,7 +7,7 @@ Check out the sidebar on the right for links to specific topics.
 
 **Rocketchat channel:** #composer https://chat.hyperledger.org/channel/composer or #composer-contributors https://chat.hyperledger.org/channel/composer-contributors
 
-**Email:**  Tracy Kuhrt on tkuhrt@hyperledger.org. See the '['Next Community Call' ](https://github.com/hyperledger/composer/wiki/NextCommunityCall)' link for the next proposed Composer community call.
+**Email:**  Tracy Kuhrt on tkuhrt@linuxfoundation.org  See the '['Next Community Call' ](https://github.com/hyperledger/composer/wiki/NextCommunityCall)' link for the next proposed Composer community call.
 
 The current release info regarding Hyperledger Composer (and Fabric compatibility) is summarised below - more info on content, fixes etc can be found on the Release page [**here**](https://github.com/hyperledger/composer/releases):
 
