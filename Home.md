@@ -7,7 +7,7 @@ IMPORTANT: Aug 31st 2018: a recent Community announcement (from IBM, a main cont
 
 Rocketchat channel: #composer https://chat.hyperledger.org/channel/composer or #composer-contributors https://chat.hyperledger.org/channel/composer-contributors
 
-Or email:  Tracy Kuhrt on tkuhrt@hyperledger.org. See the 'Next Community Call' link for the next proposed community call.
+Or email:  Tracy Kuhrt on tkuhrt@hyperledger.org. See the '['Next Community Call' ](https://github.com/hyperledger/composer/wiki/NextCommunityCall)' link for the next proposed Composer community call.
 
 The current release info for Hyperledger Composer is summarised below - more info on content, fixes etc can be found on the Release page [**here**](https://github.com/hyperledger/composer/releases):
 
