@@ -1,4 +1,4 @@
-**Next Community Call**   -> Thurs 13th September 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is scheduled to be 30-60 minutes long, although it may end earlier  https://zoom.us/my/hyperledger.community
+**Next Community Call**   -> Thurs 27th September 4pm UTC (5pm UK, 12pm ET, 9am PT). The meeting is scheduled to be 30-60 minutes long, although it may end earlier  https://zoom.us/my/hyperledger.community
 ***
 
 ### IMPORTANT: Aug 31st 2018: a recent Community announcement (from IBM, a main contributor) concerning Hyperledger Composer has been posted [here](https://lists.hyperledger.org/g/composer/message/125). If you're interested in getting involved with maintaining/enhancing Hyperledger Composer, or contributing in general, please post on either:
