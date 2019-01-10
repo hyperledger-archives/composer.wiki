@@ -1,4 +1,4 @@
-**Next Community Call**   -> Thurs 20th December 4pm UTC (5pm UK, 12pm ET, 9am PT). Agenda -> https://github.com/hyperledger/composer/wiki/Meeting-20th-December-2018
+**Next Community Call**   -> Thurs 24th January 4pm UTC (5pm UK, 12pm ET, 9am PT). Agenda -> https://github.com/hyperledger/composer/wiki/Meeting-24th-January-2019
 
 The meeting is scheduled to be 30-60 minutes long, although it may end earlier  https://zoom.us/my/hyperledger.community.3
 ***
@@ -7,6 +7,9 @@ The meeting is scheduled to be 30-60 minutes long, although it may end earlier  
 
 Contact: Paul O'Mahoney (@mahoney1 or @rthatcher on Rocketchat)
 
+If you're interested in developing apps for production (Composer is currently for demos and PoCs currently) then try out the new Fabric 1.4 programming model (that includes aspects of Composer, ie ease of development) - There are samples in the Fabric docs, with Tutorials: https://hyperledger-fabric.readthedocs.io/en/latest/tutorials.html
+and a comprehensive "Developing Applications" section - 
+https://hyperledger-fabric.readthedocs.io/en/latest/developapps/developing_applications.html
 **Download Calendar invites**
 
 The schedule for calls is Schedule A below (every 2nd Thursday): 
