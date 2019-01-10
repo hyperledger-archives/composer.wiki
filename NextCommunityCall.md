@@ -7,7 +7,7 @@ The meeting is scheduled to be 30-60 minutes long, although it may end earlier  
 
 Contact: Paul O'Mahoney (@mahoney1 or @rthatcher on Rocketchat)
 
-If you're interested in developing apps for production (Composer is currently for demos and PoCs currently) then try out the new Fabric 1.4 programming model (that includes aspects of Composer, ie ease of development) - There are samples in the Fabric docs, with Tutorials: https://hyperledger-fabric.readthedocs.io/en/latest/tutorials.html
+If you're interested in developing apps for production (Composer is for demos and PoCs only - currently - and cannot be used in production), then try out the new Fabric 1.4 programming model (that includes aspects of Composer, ie ease of development) - There are samples in the Fabric docs, with Tutorials: https://hyperledger-fabric.readthedocs.io/en/latest/tutorials.html
 and a comprehensive "Developing Applications" section - 
 https://hyperledger-fabric.readthedocs.io/en/latest/developapps/developing_applications.html
 **Download Calendar invites**
