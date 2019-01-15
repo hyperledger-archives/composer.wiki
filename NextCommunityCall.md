@@ -1,6 +1,6 @@
 **Next Community Call**   ->  *** TBA *** - normally Thursdays 4pm UTC (5pm UK, 12pm ET, 9am PT). Agenda -> 
 
-Hyperledger Composer is looking for someone to host future calls - please contact Tracy Kuhrt (tkuhrt@hyperledger.org) to raise your interest, understand qualifying criteria etc. Also see the mail notice below - if you're developing apps for production, you should looking at the Fabric 1.4 programming model featuring native APIs, and ease of use (much of which was taken from Composer) -> https://hyperledger-fabric.readthedocs.io/en/latest/developapps/developing_applications.html
+Hyperledger Composer is looking for someone to host future calls - please contact Tracy Kuhrt (tkuhrt@hyperledger.org) to raise your interest, understand qualifying criteria etc. Also see the mail notice below - if you're developing apps for production, you should looking at the Fabric 1.4 programming model featuring native APIs, and ease of use (much of which aims to replicate 'ease of use' as seen in Composer) -> https://hyperledger-fabric.readthedocs.io/en/latest/developapps/developing_applications.html
 
 The meeting is scheduled to be 30-60 minutes long, although it may end earlier  https://zoom.us/my/hyperledger.community.3
 ***
