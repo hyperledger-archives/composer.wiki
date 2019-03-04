@@ -11,6 +11,7 @@ Check out the sidebar on the right for links to specific topics.
 
 The current release info regarding Hyperledger Composer (and Fabric compatibility) is summarised below - more info on content, fixes etc can be found on the Release page [**here**](https://github.com/hyperledger/composer/releases):
 
+<a name="composertable"></a>
 
 | Release Stream | Current Version | Release Notes  | Github | Docs Site | Fabric Image Version
 | :---------------------- | :----------------------- |:----------------------- |:-----------------|:----------------|:----------------
