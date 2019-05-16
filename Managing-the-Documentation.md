@@ -14,6 +14,7 @@ What you will see under that directory is:
 3. [next](https://hyperledger.github.io/composer/next/) ie. next release of code in the `next` subdirectory
 4. [next-unstable pre-release docs](https://hyperledger.github.io/composer/next-unstable/) ie. next level of code to be released ie. pre-release docs for next release in the `next-unstable` directory
 5. [v0.16 kept for compatability with fabric 1.0](https://hyperledger.github.io/composer/v0.16/) ie. kept for compatability with fabric 1.0 in the `v0.16` subdirectory
+6. [v0.19 kept for compatability with fabric 1.1](https://hyperledger.github.io/composer/v0.19/) ie. kept for compatability with fabric 1.1 in the `v0.19` subdirectory
 
 ## How do I edit the docs?
 So you want to fix a bug or make some changes to the existing documentation to make them better?
