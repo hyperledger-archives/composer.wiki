@@ -93,10 +93,10 @@ This does not include the Composer Rest Server card store such as MongoDB if you
 
 Given that Cloud Wallets persist the card store in places other than the local file system, these steps will work for all wallet types. It won’t cover looking directly on the file system when using the local file system wallet implementation
 
-1.	Get a list of all the cards in the card store using composer card list -q. This gives just a list of the cards
-2.	You need to export each card into a card file For example composer card export -c admin@basic-sample-network
+1.	Get a list of all the cards in the card store using `composer card list -q`. This gives just a list of the cards
+2.	You need to export each card into a card file For example `composer card export -c admin@basic-sample-network`
 3.	Change the file extension from `.card` to `.zip` to make it easy to unzip file file and unzip it.
-4.	In the credentials directory is the certificate file. You can either paste the contents into an online too such as https://www.sslshopper.com/certificate-decoder.html or you can decode directly using the openssl command with openssl x509 -in certificate -text -noout
+4.	In the credentials directory is the certificate file. You can either paste the contents into an online tool such as https://www.sslshopper.com/certificate-decoder.html or you can decode directly using the openssl command with `openssl x509 -in certificate -text -noout`
  
 ## How to create a new card file with a new identity
 
