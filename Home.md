@@ -3,6 +3,8 @@
 This wiki is used to track useful information about Hyperledger Composer for the Community.
 Check out the sidebar on the right for links to specific topics.
 
+### IMPORTANT: MAY 20th 2019: Ensure your composer users certificates do not expire.  There is a potential to be locked out of the business network if all users certificates expire.  Important education documentation has been added  [here](https://github.com/hyperledger/composer/wiki/HandlingCertificateRenewal) on Handling Certificate Renewal
+
 ### IMPORTANT: Aug 31st 2018: a recent Community announcement (from IBM, a main contributor) concerning Hyperledger Composer has been posted [here](https://lists.hyperledger.org/g/composer/message/125). If you're interested in getting involved with maintaining/enhancing Hyperledger Composer, or contributing in general, please post on either:
 
 **Rocketchat channel:** #composer https://chat.hyperledger.org/channel/composer or #composer-contributors https://chat.hyperledger.org/channel/composer-contributors
